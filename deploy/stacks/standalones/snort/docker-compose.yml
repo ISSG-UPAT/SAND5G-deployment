@@ -1,0 +1,63 @@
+services:
+  snort3:
+    image: issgupat/snort-docker-sand5g:latest
+    hostname: snort3
+    extra_hosts:
+      - "snort3:127.0.0.1"
+    network_mode: "host"
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - custom_data:/home/snorty/custom
+      - alerts_data:/home/snorty/alerts
+      - /etc/localtime:/etc/localtime:ro
+    environment:
+      - TZ=Europe/Athens
+      - RULES_FILE=/home/snorty/custom/custom_alert_drop_block.rules
+      - VERBOSE=1
+      - SNORT_ALERT_MODE=alert_json
+      - SNORT_DAQ_MODE=nfq
+      - INTERFACE=ens3
+      - QUEUE=0
+      - IN_IF=ogstun
+      - OUT_IF=ens3
+      - TABLE_IN=FORWARD
+      - TABLE_OUT=FORWARD
+      - RULE_IN="-i $IN_IF -o $OUT_IF -j NFQUEUE --queue-num $QUEUE --queue-bypass"
+      - RULE_OUT="-i $OUT_IF -o $IN_IF  -j NFQUEUE --queue-num $QUEUE --queue-bypass"
+
+    privileged: true
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+
+  fileagent:
+    image: issgupat/fileagent-docker-sand5g:latest
+    environment:
+      - PORT=8000
+      - HOST="0.0.0.0"
+      - FILE=custom_alert_drop_block.rules
+      # - FILE=local.rules
+      - DIRECTORY=/app/custom
+    hostname: fileagent
+    network_mode: "host"
+    ports:
+      - "8000:8000"
+    volumes:
+      - custom_data:/app/custom
+
+volumes:
+  alerts_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ../../../tools/snort/volumes/alerts
+
+  custom_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ../../../tools/snort/volumes/custom

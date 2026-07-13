@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<!DOCTYPE niktoscan SYSTEM "/usr/share/doc/nikto/nikto.dtd">
+<niktoscan hoststest="0" options="-h http://localhost -ask no -nointeractive -Display V -Plugins @@ALL -Cgidirs all -Format xml -output logs/nikto.xml" version="2.1.5" scanstart="Wed Mar 18 10:32:10 2026" scanend="Thu Jan  1 00:00:00 1970" scanelapsed=" seconds" nxmlversion="1.2">
+
+<scandetails targetip="127.0.0.1" targethostname="localhost" targetport="80" targetbanner="nginx/1.27.5" starttime="2026-03-18 10:32:10" sitename="http://localhost:80" siteip="http://127.0.0.1:80" hostheader="localhost" errors="0" checks="6544">
+
+
+<item id="999976" osvdbid="0" osvdblink="http://osvdb.org/0" method="GET">
+<description><![CDATA[The anti-clickjacking X-Frame-Options header is not present.]]></description>
+<uri><![CDATA[/]]></uri>
+<namelink><![CDATA[http://localhost:80/]]></namelink>
+<iplink><![CDATA[http://127.0.0.1:80/]]></iplink>
+</item>
+
+<item id="999972" osvdbid="0" osvdblink="http://osvdb.org/0" method="DEBUG">
+<description><![CDATA[DEBUG HTTP verb may show server debugging information. See http://msdn.microsoft.com/en-us/library/e8z01xdh%28VS.80%29.aspx for details.]]></description>
+<uri><![CDATA[HASH(0x561de0e39038)]]></uri>
+<namelink><![CDATA[http://localhost:80HASH(0x561de0e39038)]]></namelink>
+<iplink><![CDATA[http://127.0.0.1:80HASH(0x561de0e39038)]]></iplink>
+</item>
+
+<statistics elapsed="39" itemsfound="2" itemstested="6544" endtime="2026-03-18 10:32:49" />
+</scandetails>
+
+
+</niktoscan>

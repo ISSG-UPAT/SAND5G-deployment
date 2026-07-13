@@ -1,0 +1,122 @@
+###################### Filebeat Configuration #########################
+#logging.level: debug
+#logging.selectors: ["*"]
+http:
+  enabled: true
+  host: "0.0.0.0"
+  port: 5066
+
+setup.template.enabled: false
+setup.ilm.enabled: false
+
+# ============================== Filebeat inputs =============================
+filebeat.inputs:
+  # ── Snort3 alerts ─────────────────────────────────────────────────────────
+  # File: /opt/sand5g/snort/alerts/alert_json.txt on the host
+  # Mount: /snort_data inside the pod
+  # Format: one JSON object per line (NDJSON, alert_json output mode)
+  - type: filestream
+    id: snort
+    enabled: true
+    paths:
+      - /snort_data/alert_json.txt
+    fields:
+      log_type: snort
+      sensor: snort3
+    parsers:
+      - ndjson:
+          keys_under_root: true
+          add_error_key: true
+          ignore_decoding_error: true
+
+  # ── Suricata alerts (EVE JSON) ─────────────────────────────────────────────
+  # File: /opt/sand5g/suricata/alerts/eve.json on the host
+  # Mount: /suricata_data inside the pod
+  # Format: EVE JSON — one JSON object per line; event_type field distinguishes
+  #         alert / dns / http / flow / stats records.
+  - type: filestream
+    id: suricata
+    enabled: true
+    paths:
+      - /suricata_data/eve.json
+    fields:
+      log_type: suricata
+      sensor: suricata
+    parsers:
+      - ndjson:
+          keys_under_root: true
+          add_error_key: true
+          ignore_decoding_error: true
+    # Only forward alert events; drop stats/flow/dns noise
+    processors:
+      - drop_event:
+          when:
+            not:
+              or:
+                - equals:
+                    event_type: "alert"
+                - equals:
+                    event_type: "dns"
+                - equals:
+                    event_type: "http"
+
+# ============================== Filebeat modules =============================
+#filebeat.modules:
+#  - module: system
+#    syslog:
+#      enabled: true
+#      var.paths: ["/host/var/log/auth.log"]
+#    auth:
+#      enabled: true
+#      var.paths: ["/host/var/log/auth.log"]
+# ============================== Filebeat outputs =============================
+output.kafka:
+#  pipeline: filebeat-8.17.3-system-auth-entrypoint
+  # Enable the Kafka output
+  enabled: true
+  # Define the Kafka brokers to connect to (since we set advertised listener to localhost)
+  hosts: ["10.50.90.11:9093"]
+  # Set the topic that Filebeat will send logs to
+  topic: 'filebeat'
+  headers:
+    - key: "orgId"
+      value: "3"
+    - key: "projectId"
+      value: "10"
+  bulk_max_size: 50        # send up to 50 events per request
+  bulk_flush_frequency: 2s # send whatever you have every 1 second
+  # Optional: Configure partitioning strategy if needed (e.g., round-robin, hash of a field)
+  partition.round_robin:
+    reachable_only: false
+  required_acks: 1
+  compression: gzip
+  max_message_bytes: 1000000
+  ssl:
+    certificate_authorities: ["/usr/share/filebeat/kafka-certs/ca.crt"]
+    certificate: "/usr/share/filebeat/kafka-certs/client.crt"
+    key: "/usr/share/filebeat/kafka-certs/client.key"
+
+#output.elasticsearch:
+#  enabled: true
+#  hosts: ["https://37.59.24.117:9200"]
+#  username: "elastic"
+#  password: "elastic"
+#  ssl.verification_mode: "none"
+#  ssl:
+#    certificate_authorities: ["/usr/share/filebeat/elastic-certs/ca.crt"]
+queue.disk:
+  max_size: 10MB
+  path: "/var/lib/filebeat/queue"
+
+filebeat.config.modules:
+  path: ${path.config}/modules.d/*.yml
+  reload.enabled: false
+
+processors:
+  - add_id: ~
+  - add_fields:
+      target: ''
+      fields:
+        host_os_hostname: "${HOST_HOSTNAME}"
+  - drop_fields:
+      fields: ["timestamp"]

@@ -1,0 +1,56 @@
+services:
+  netbird:
+    image: netbirdio/netbird:latest
+    container_name: sand5g-netbird-standalone
+    hostname: ${NB_HOSTNAME:-sand5g-peer}
+    cap_add:
+      - NET_ADMIN
+      - SYS_RESOURCE
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    environment:
+      - NB_SETUP_KEY=${NB_SETUP_KEY:-}
+      - NB_MANAGEMENT_URL=${NB_MANAGEMENT_URL}
+      - NB_LOG_LEVEL=${NB_LOG_LEVEL:-info}
+      - NB_HOSTNAME=${NB_HOSTNAME:-sand5g-peer}
+    volumes:
+      - netbird_data:/var/lib/netbird
+    restart: unless-stopped
+    networks:
+      sand5g_proxy:
+
+
+ socks5:
+    build:
+      context: .
+      dockerfile: Dockerfile.socks5
+    image: sand5g-socks5:latest
+    container_name: sand5g-socks5-standalone
+    network_mode: "container:sand5g-netbird-standalone"
+    restart: unless-stopped
+    depends_on:
+      - netbird
+
+  hive-inbound:
+    image: alpine/socat:latest
+    container_name: sand5g-netbird-hive-inbound
+    network_mode: "container:sand5g-netbird-standalone"
+    command:
+      - TCP-LISTEN:9000,fork,reuseaddr,bind=0.0.0.0
+      - TCP:thehive:9000
+    restart: unless-stopped
+    depends_on:
+      - netbird
+
+volumes:
+  netbird_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ./volumes/data
+
+networks:
+  sand5g_proxy:
+    external: true
+    name: sand5g_proxy

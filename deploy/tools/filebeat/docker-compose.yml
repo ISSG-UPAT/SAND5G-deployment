@@ -1,0 +1,17 @@
+version: "3.7"
+
+services:
+  filebeat:
+    image: docker.elastic.co/beats/filebeat:8.17.3
+    container_name: filebeat
+    user: root
+    network_mode: host
+    privileged: true
+    volumes:
+      - "./filebeat.yml:/usr/share/filebeat/filebeat.yml"
+      - "/home/ubuntu/certs:/usr/share/filebeat/kafka-certs:ro"
+      - "/home/ubuntu/SAND5GAutomations/deploy/tools/snort/volumes/alerts:/snort_data:ro"
+    environment:
+      - HOST_HOSTNAME=${HOSTNAME}
+    ports:
+      - "5066:5066"

@@ -1,0 +1,50 @@
+FROM ubuntu:22.04
+
+
+USER root
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y \
+    autoconf \
+    automake \
+    bash \
+    build-essential \
+    cargo \
+    git \
+    iptables \
+    iproute2 \
+    libdpdk-dev \
+    libgeoip-dev \
+    libjansson-dev \
+    libmagic-dev \
+    libnetfilter-queue-dev \
+    libnfnetlink-dev \
+    libpcap-dev \
+    libpcre3-dev \
+    libtool \
+    libyaml-dev \
+    net-tools \
+    pkg-config \
+    python3 \
+    python3-pip \
+    ranger \
+    rustc \
+    software-properties-common \
+    sudo \
+    suricata \
+    wget \
+    zlib1g-dev 
+
+# Create the suricaty user and its home directory
+RUN useradd -m -s /bin/bash suricaty
+# Set a default password for the suricaty user
+RUN echo "suricaty:password" | chpasswd
+# Add suricaty to the sudoers file
+RUN echo "suricaty ALL=(ALL) NOPASSWD:ALL" >> /etc/sudoers
+
+WORKDIR /home/suricaty
+
+COPY volumes/scripts /home/suricaty/scripts
+RUN chmod +x /home/suricaty/scripts/entrypoint.sh
+ENTRYPOINT [  "/home/suricaty/scripts/entrypoint.sh" ]

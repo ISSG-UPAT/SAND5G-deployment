@@ -1,0 +1,53 @@
+services:
+
+  snort3:
+    image: issgupat/snort-docker-sand5g:kubernetes-latest
+    hostname: snort3
+    network_mode: "host"
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    privileged: true
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+    volumes:
+      - snort_custom:/home/snorty/custom
+      - snort_alerts:/home/snorty/alerts
+      - /etc/localtime:/etc/localtime:ro
+    environment:
+      - TZ=Europe/Athens
+      - IDS_MODE=n6
+      - IDS_QUEUE=0
+      - N6_IF=ogstun
+      - IDS_RULES_FILE=/home/snorty/custom/local.rules
+
+  fileagent:
+    image: issgupat/fileagent-docker-sand5g:latest
+    hostname: fileagent
+    network_mode: "host"
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    volumes:
+      - snort_custom:/app/custom
+    environment:
+      - PORT=8000
+      - HOST=0.0.0.0
+      - FILE=local.rules
+      - DIRECTORY=/app/custom
+
+volumes:
+  snort_custom:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ../../../tools/snort/volumes/custom
+
+  snort_alerts:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ../../../tools/snort/volumes/alerts

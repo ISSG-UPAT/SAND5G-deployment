@@ -1,0 +1,232 @@
+# Nmap 7.80 scan initiated Wed Mar 18 10:27:10 2026 as: nmap -vv -sC -sV -p- -T5 -oN logs/nmap.log -Pn localhost
+Nmap scan report for localhost (127.0.0.1)
+Host is up, received user-set (0.00014s latency).
+Scanned at 2026-03-18 10:27:11 UTC for 63s
+Not shown: 65528 closed ports
+Reason: 65528 conn-refused
+PORT      STATE SERVICE     REASON  VERSION
+22/tcp    open  ssh         syn-ack OpenSSH 8.9p1 Ubuntu 3ubuntu0.14 (Ubuntu Linux; protocol 2.0)
+80/tcp    open  http        syn-ack nginx 1.27.5
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+|_http-server-header: nginx/1.27.5
+|_http-title: Site doesn't have a title (application/octet-stream, text/plain).
+6010/tcp  open  x11?        syn-ack
+8000/tcp  open  http-alt    syn-ack uvicorn
+| fingerprint-strings: 
+|   DNSStatusRequestTCP, DNSVersionBindReqTCP, GenericLines, RTSPRequest, SSLSessionReq, Socks4, Socks5, TerminalServerCookie: 
+|     HTTP/1.1 400 Bad Request
+|     content-type: text/plain; charset=utf-8
+|     Connection: close
+|     Invalid HTTP request received.
+|   FourOhFourRequest, HTTPOptions: 
+|     HTTP/1.1 404 Not Found
+|     date: Wed, 18 Mar 2026 10:27:24 GMT
+|     server: uvicorn
+|     content-length: 22
+|     content-type: application/json
+|     Connection: close
+|     {"detail":"Not Found"}
+|   GetRequest: 
+|     HTTP/1.1 404 Not Found
+|     date: Wed, 18 Mar 2026 10:27:19 GMT
+|     server: uvicorn
+|     content-length: 22
+|     content-type: application/json
+|     Connection: close
+|_    {"detail":"Not Found"}
+|_http-server-header: uvicorn
+|_http-title: Site doesn't have a title (application/json).
+8080/tcp  open  http-proxy  syn-ack uvicorn
+| fingerprint-strings: 
+|   DNSVersionBindReqTCP, RPCCheck: 
+|     HTTP/1.1 400 Bad Request
+|     date: Wed, 18 Mar 2026 10:27:24 GMT
+|     server: uvicorn
+|     content-type: text/plain; charset=utf-8
+|     content-length: 30
+|     connection: close
+|     Invalid HTTP request received.
+|   FourOhFourRequest, GetRequest, HTTPOptions, RTSPRequest: 
+|     HTTP/1.1 404 Not Found
+|     date: Wed, 18 Mar 2026 10:27:19 GMT
+|     server: uvicorn
+|     content-length: 22
+|     content-type: application/json
+|     {"detail":"Not Found"}
+|   Socks4, Socks5: 
+|     HTTP/1.1 400 Bad Request
+|     date: Wed, 18 Mar 2026 10:27:19 GMT
+|     server: uvicorn
+|     content-type: text/plain; charset=utf-8
+|     content-length: 30
+|     connection: close
+|_    Invalid HTTP request received.
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+|_http-server-header: uvicorn
+|_http-title: Site doesn't have a title (application/json).
+9000/tcp  open  cslistener? syn-ack
+| fingerprint-strings: 
+|   DNSVersionBindReqTCP, RPCCheck: 
+|     HTTP/1.1 400 Bad Request
+|     Date: Wed, 18 Mar 2026 10:27:25 GMT
+|     Connection: close
+|     Content-Type: text/plain; charset=UTF-8
+|     Content-Length: 23
+|     Unsupported HTTP method
+|   GetRequest, HTTPOptions: 
+|     HTTP/1.1 400 Bad Request
+|     Date: Wed, 18 Mar 2026 10:27:25 GMT
+|     Connection: close
+|     Content-Type: text/plain; charset=UTF-8
+|     Content-Length: 107
+|     Cannot establish effective URI of request to `/`, request has a relative URI and is missing a `Host` header
+|   RTSPRequest: 
+|     HTTP/1.1 505 HTTP Version Not Supported
+|     Date: Wed, 18 Mar 2026 10:27:25 GMT
+|     Connection: close
+|     Content-Type: text/plain; charset=UTF-8
+|     Content-Length: 74
+|     server does not support the HTTP protocol version used in the request.
+|   SSLSessionReq, TerminalServerCookie: 
+|     HTTP/1.1 400 Bad Request
+|     Date: Wed, 18 Mar 2026 10:27:37 GMT
+|     Connection: close
+|     Content-Type: text/plain; charset=UTF-8
+|     Content-Length: 23
+|_    Unsupported HTTP method
+27017/tcp open  mongod?     syn-ack
+| fingerprint-strings: 
+|   FourOhFourRequest, GetRequest: 
+|     HTTP/1.0 200 OK
+|     Connection: close
+|     Content-Type: text/plain
+|     Content-Length: 85
+|     looks like you are trying to access MongoDB over HTTP on the native driver port.
+|   mongodb: 
+|     errmsg
+|     Unsupported OP_QUERY command: serverStatus. The client driver may require an upgrade. For more details see https://dochub.mongodb.org/core/legacy-opcode-removal
+|     code
+|     codeName
+|_    UnsupportedOpQueryCommand
+|_mongodb-databases: ERROR: Script execution failed (use -d to debug)
+|_mongodb-info: ERROR: Script execution failed (use -d to debug)
+4 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port8000-TCP:V=7.80%I=7%D=3/18%Time=69BA7E08%P=x86_64-pc-linux-gnu%r(Ge
+SF:nericLines,76,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ncontent-type:\x20t
+SF:ext/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\nInvalid\x20H
+SF:TTP\x20request\x20received\.")%r(GetRequest,AD,"HTTP/1\.1\x20404\x20Not
+SF:\x20Found\r\ndate:\x20Wed,\x2018\x20Mar\x202026\x2010:27:19\x20GMT\r\ns
+SF:erver:\x20uvicorn\r\ncontent-length:\x2022\r\ncontent-type:\x20applicat
+SF:ion/json\r\nConnection:\x20close\r\n\r\n{\"detail\":\"Not\x20Found\"}")
+SF:%r(FourOhFourRequest,AD,"HTTP/1\.1\x20404\x20Not\x20Found\r\ndate:\x20W
+SF:ed,\x2018\x20Mar\x202026\x2010:27:24\x20GMT\r\nserver:\x20uvicorn\r\nco
+SF:ntent-length:\x2022\r\ncontent-type:\x20application/json\r\nConnection:
+SF:\x20close\r\n\r\n{\"detail\":\"Not\x20Found\"}")%r(Socks5,76,"HTTP/1\.1
+SF:\x20400\x20Bad\x20Request\r\ncontent-type:\x20text/plain;\x20charset=ut
+SF:f-8\r\nConnection:\x20close\r\n\r\nInvalid\x20HTTP\x20request\x20receiv
+SF:ed\.")%r(Socks4,76,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ncontent-type:
+SF:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\nInvalid
+SF:\x20HTTP\x20request\x20received\.")%r(HTTPOptions,AD,"HTTP/1\.1\x20404\
+SF:x20Not\x20Found\r\ndate:\x20Wed,\x2018\x20Mar\x202026\x2010:27:24\x20GM
+SF:T\r\nserver:\x20uvicorn\r\ncontent-length:\x2022\r\ncontent-type:\x20ap
+SF:plication/json\r\nConnection:\x20close\r\n\r\n{\"detail\":\"Not\x20Foun
+SF:d\"}")%r(RTSPRequest,76,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ncontent-
+SF:type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\nIn
+SF:valid\x20HTTP\x20request\x20received\.")%r(DNSVersionBindReqTCP,76,"HTT
+SF:P/1\.1\x20400\x20Bad\x20Request\r\ncontent-type:\x20text/plain;\x20char
+SF:set=utf-8\r\nConnection:\x20close\r\n\r\nInvalid\x20HTTP\x20request\x20
+SF:received\.")%r(DNSStatusRequestTCP,76,"HTTP/1\.1\x20400\x20Bad\x20Reque
+SF:st\r\ncontent-type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20c
+SF:lose\r\n\r\nInvalid\x20HTTP\x20request\x20received\.")%r(SSLSessionReq,
+SF:76,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ncontent-type:\x20text/plain;\
+SF:x20charset=utf-8\r\nConnection:\x20close\r\n\r\nInvalid\x20HTTP\x20requ
+SF:est\x20received\.")%r(TerminalServerCookie,76,"HTTP/1\.1\x20400\x20Bad\
+SF:x20Request\r\ncontent-type:\x20text/plain;\x20charset=utf-8\r\nConnecti
+SF:on:\x20close\r\n\r\nInvalid\x20HTTP\x20request\x20received\.");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port8080-TCP:V=7.80%I=7%D=3/18%Time=69BA7E08%P=x86_64-pc-linux-gnu%r(Ge
+SF:tRequest,9A,"HTTP/1\.1\x20404\x20Not\x20Found\r\ndate:\x20Wed,\x2018\x2
+SF:0Mar\x202026\x2010:27:19\x20GMT\r\nserver:\x20uvicorn\r\ncontent-length
+SF::\x2022\r\ncontent-type:\x20application/json\r\n\r\n{\"detail\":\"Not\x
+SF:20Found\"}")%r(HTTPOptions,9A,"HTTP/1\.1\x20404\x20Not\x20Found\r\ndate
+SF::\x20Wed,\x2018\x20Mar\x202026\x2010:27:19\x20GMT\r\nserver:\x20uvicorn
+SF:\r\ncontent-length:\x2022\r\ncontent-type:\x20application/json\r\n\r\n{
+SF:\"detail\":\"Not\x20Found\"}")%r(RTSPRequest,9A,"HTTP/1\.1\x20404\x20No
+SF:t\x20Found\r\ndate:\x20Wed,\x2018\x20Mar\x202026\x2010:27:19\x20GMT\r\n
+SF:server:\x20uvicorn\r\ncontent-length:\x2022\r\ncontent-type:\x20applica
+SF:tion/json\r\n\r\n{\"detail\":\"Not\x20Found\"}")%r(FourOhFourRequest,9A
+SF:,"HTTP/1\.1\x20404\x20Not\x20Found\r\ndate:\x20Wed,\x2018\x20Mar\x20202
+SF:6\x2010:27:19\x20GMT\r\nserver:\x20uvicorn\r\ncontent-length:\x2022\r\n
+SF:content-type:\x20application/json\r\n\r\n{\"detail\":\"Not\x20Found\"}"
+SF:)%r(Socks5,C0,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ndate:\x20Wed,\x201
+SF:8\x20Mar\x202026\x2010:27:19\x20GMT\r\nserver:\x20uvicorn\r\ncontent-ty
+SF:pe:\x20text/plain;\x20charset=utf-8\r\ncontent-length:\x2030\r\nconnect
+SF:ion:\x20close\r\n\r\nInvalid\x20HTTP\x20request\x20received\.")%r(Socks
+SF:4,C0,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ndate:\x20Wed,\x2018\x20Mar\
+SF:x202026\x2010:27:19\x20GMT\r\nserver:\x20uvicorn\r\ncontent-type:\x20te
+SF:xt/plain;\x20charset=utf-8\r\ncontent-length:\x2030\r\nconnection:\x20c
+SF:lose\r\n\r\nInvalid\x20HTTP\x20request\x20received\.")%r(RPCCheck,C0,"H
+SF:TTP/1\.1\x20400\x20Bad\x20Request\r\ndate:\x20Wed,\x2018\x20Mar\x202026
+SF:\x2010:27:24\x20GMT\r\nserver:\x20uvicorn\r\ncontent-type:\x20text/plai
+SF:n;\x20charset=utf-8\r\ncontent-length:\x2030\r\nconnection:\x20close\r\
+SF:n\r\nInvalid\x20HTTP\x20request\x20received\.")%r(DNSVersionBindReqTCP,
+SF:C0,"HTTP/1\.1\x20400\x20Bad\x20Request\r\ndate:\x20Wed,\x2018\x20Mar\x2
+SF:02026\x2010:27:24\x20GMT\r\nserver:\x20uvicorn\r\ncontent-type:\x20text
+SF:/plain;\x20charset=utf-8\r\ncontent-length:\x2030\r\nconnection:\x20clo
+SF:se\r\n\r\nInvalid\x20HTTP\x20request\x20received\.");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port9000-TCP:V=7.80%I=7%D=3/18%Time=69BA7E0D%P=x86_64-pc-linux-gnu%r(Ge
+SF:tRequest,FD,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Wed,\x2018\
+SF:x20Mar\x202026\x2010:27:25\x20GMT\r\nConnection:\x20close\r\nContent-Ty
+SF:pe:\x20text/plain;\x20charset=UTF-8\r\nContent-Length:\x20107\r\n\r\nCa
+SF:nnot\x20establish\x20effective\x20URI\x20of\x20request\x20to\x20`/`,\x2
+SF:0request\x20has\x20a\x20relative\x20URI\x20and\x20is\x20missing\x20a\x2
+SF:0`Host`\x20header")%r(HTTPOptions,FD,"HTTP/1\.1\x20400\x20Bad\x20Reques
+SF:t\r\nDate:\x20Wed,\x2018\x20Mar\x202026\x2010:27:25\x20GMT\r\nConnectio
+SF:n:\x20close\r\nContent-Type:\x20text/plain;\x20charset=UTF-8\r\nContent
+SF:-Length:\x20107\r\n\r\nCannot\x20establish\x20effective\x20URI\x20of\x2
+SF:0request\x20to\x20`/`,\x20request\x20has\x20a\x20relative\x20URI\x20and
+SF:\x20is\x20missing\x20a\x20`Host`\x20header")%r(RTSPRequest,EA,"HTTP/1\.
+SF:1\x20505\x20HTTP\x20Version\x20Not\x20Supported\r\nDate:\x20Wed,\x2018\
+SF:x20Mar\x202026\x2010:27:25\x20GMT\r\nConnection:\x20close\r\nContent-Ty
+SF:pe:\x20text/plain;\x20charset=UTF-8\r\nContent-Length:\x2074\r\n\r\nThe
+SF:\x20server\x20does\x20not\x20support\x20the\x20HTTP\x20protocol\x20vers
+SF:ion\x20used\x20in\x20the\x20request\.")%r(RPCCheck,A8,"HTTP/1\.1\x20400
+SF:\x20Bad\x20Request\r\nDate:\x20Wed,\x2018\x20Mar\x202026\x2010:27:25\x2
+SF:0GMT\r\nConnection:\x20close\r\nContent-Type:\x20text/plain;\x20charset
+SF:=UTF-8\r\nContent-Length:\x2023\r\n\r\nUnsupported\x20HTTP\x20method")%
+SF:r(DNSVersionBindReqTCP,A8,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\
+SF:x20Wed,\x2018\x20Mar\x202026\x2010:27:25\x20GMT\r\nConnection:\x20close
+SF:\r\nContent-Type:\x20text/plain;\x20charset=UTF-8\r\nContent-Length:\x2
+SF:023\r\n\r\nUnsupported\x20HTTP\x20method")%r(SSLSessionReq,A8,"HTTP/1\.
+SF:1\x20400\x20Bad\x20Request\r\nDate:\x20Wed,\x2018\x20Mar\x202026\x2010:
+SF:27:37\x20GMT\r\nConnection:\x20close\r\nContent-Type:\x20text/plain;\x2
+SF:0charset=UTF-8\r\nContent-Length:\x2023\r\n\r\nUnsupported\x20HTTP\x20m
+SF:ethod")%r(TerminalServerCookie,A8,"HTTP/1\.1\x20400\x20Bad\x20Request\r
+SF:\nDate:\x20Wed,\x2018\x20Mar\x202026\x2010:27:37\x20GMT\r\nConnection:\
+SF:x20close\r\nContent-Type:\x20text/plain;\x20charset=UTF-8\r\nContent-Le
+SF:ngth:\x2023\r\n\r\nUnsupported\x20HTTP\x20method");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port27017-TCP:V=7.80%I=7%D=3/18%Time=69BA7E0D%P=x86_64-pc-linux-gnu%r(m
+SF:ongodb,114,"\x14\x01\0\0\x0e8\0\0:0\0\0\x01\0\0\0\x08\0\0\0\0\0\0\0\0\0
+SF:\0\0\0\0\0\0\x01\0\0\0\xf0\0\0\0\x01ok\0\0\0\0\0\0\0\0\0\x02errmsg\0\xa
+SF:1\0\0\0Unsupported\x20OP_QUERY\x20command:\x20serverStatus\.\x20The\x20
+SF:client\x20driver\x20may\x20require\x20an\x20upgrade\.\x20For\x20more\x2
+SF:0details\x20see\x20https://dochub\.mongodb\.org/core/legacy-opcode-remo
+SF:val\0\x10code\0`\x01\0\0\x02codeName\0\x1a\0\0\0UnsupportedOpQueryComma
+SF:nd\0\0")%r(GetRequest,A9,"HTTP/1\.0\x20200\x20OK\r\nConnection:\x20clos
+SF:e\r\nContent-Type:\x20text/plain\r\nContent-Length:\x2085\r\n\r\nIt\x20
+SF:looks\x20like\x20you\x20are\x20trying\x20to\x20access\x20MongoDB\x20ove
+SF:r\x20HTTP\x20on\x20the\x20native\x20driver\x20port\.\r\n")%r(FourOhFour
+SF:Request,A9,"HTTP/1\.0\x20200\x20OK\r\nConnection:\x20close\r\nContent-T
+SF:ype:\x20text/plain\r\nContent-Length:\x2085\r\n\r\nIt\x20looks\x20like\
+SF:x20you\x20are\x20trying\x20to\x20access\x20MongoDB\x20over\x20HTTP\x20o
+SF:n\x20the\x20native\x20driver\x20port\.\r\n");
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/bin/../share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Mar 18 10:28:14 2026 -- 1 IP address (1 host up) scanned in 63.58 seconds

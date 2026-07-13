@@ -1,0 +1,19 @@
+ARG BASE_IMAGE=suricata-docker-sand5g:latest
+FROM ${BASE_IMAGE}
+
+USER root
+
+COPY volumes/scripts /home/suricaty/scripts
+
+RUN chmod +x /home/suricaty/scripts/entrypoint.sh 
+
+WORKDIR /home/suricaty
+
+COPY volumes/custom /home/suricaty/custom
+COPY volumes/scripts /home/suricaty/scripts
+RUN chmod +x /home/suricaty/scripts/entrypoint.sh
+RUN chmod +x /home/suricaty/scripts/run_suricata.sh
+
+USER suricaty
+
+ENTRYPOINT ["/home/suricaty/scripts/entrypoint.sh"]

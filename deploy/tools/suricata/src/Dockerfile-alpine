@@ -1,0 +1,48 @@
+FROM alpine:3.20
+
+
+RUN mkdir -p /app
+WORKDIR /app
+
+# Basic deps
+RUN apk add --no-cache \
+    build-base autoconf automake libtool pcre2-dev libpcap-dev \
+    libnetfilter_queue-dev libnfnetlink-dev \
+    yaml-dev jansson-dev libmagic-dev zlib-dev \
+    rust cargo net-tools sudo bash ranger\
+    python3 py3-pip wget git
+
+# Suricata version
+ENV SURICATA_VERSION=8.0.2
+
+# GET env variables and args for the prefix and the rest of the configurations 
+
+# Download + build Suricata
+# https://github.com/OISF/suricata/archive/refs/tags/suricata-$SURICATA_VERSION.tar.gz
+# https://www.openinfosecfoundation.org/download/suricata-$SURICATA_VERSION.tar.gz
+
+RUN wget https://github.com/OISF/suricata/archive/refs/tags/suricata-$SURICATA_VERSION.tar.gz && \
+    tar -xvf suricata-$SURICATA_VERSION.tar.gz && \
+    cd suricata-$SURICATA_VERSION && \
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc/suricata \
+        --localstatedir=/var \
+        # --enable-nfqueue \
+        # --enable-af-packet \
+        # --enable-lua \
+        --enable-dpdk \
+        --enable-geoip && \
+    make -j$(nproc) && \
+    make install && \
+    ldconfig
+
+# Create dirs
+RUN mkdir -p /var/log/suricata /var/run/suricata /rules
+
+# Copy configs
+COPY suricata.yaml /etc/suricata/suricata.yaml
+COPY rules/*.rules /rules/
+
+CMD ["suricata", "-c", "/etc/suricata/suricata.yaml", "-i", "eth0", "--unix-socket"]
+

@@ -1,0 +1,28 @@
+prometheus:
+  - name: open5GS_k8s
+    url: http://10.1.6.254:30090
+    enabled: true
+    comment: "This is the Prometheus instance running in the Kubernetes cluster, which is used to monitor the Open5GS components deployed in the cluster. The URL points to the Prometheus server's service endpoint, and it is enabled for monitoring."
+    queries:
+      - name: amf_related_metrics
+        description: "This query retrieves metrics related to the Access and Mobility Management Function (AMF) in the Open5GS system. It includes metrics such as the number of active AMF sessions, the number of AMF registration requests, and the number of AMF authentication requests. These metrics are crucial for monitoring the performance and health of the AMF component in the Open5GS deployment."
+        metrics:
+          - name: amf_active_sessions
+            description: "Number of active AMF sessions in the Open5GS system."
+            query: "amf_active_sessions"
+
+          - name: gnb
+            description: "Number of gNBs in the Open5GS system."
+            query: "gnb"
+
+          - name: ran_ue
+            description: "Number of RAN UEs in the Open5GS system."
+            query: "ran_ue"
+  - name: local_prometheus
+    url: http://localhost:9090
+    enabled: true
+    comment: "This is the local Prometheus instance running on the same machine as the monitoring tool. It is enabled for monitoring, and the URL points to the default Prometheus server endpoint. This instance can be used for testing/sanity checking."
+    queries: []
+
+scrape_interval: 10
+number_of_records_to_keep_in_json: 10

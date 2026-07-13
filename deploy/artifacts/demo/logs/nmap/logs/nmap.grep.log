@@ -1,0 +1,5 @@
+# Nmap 7.80 scan initiated Wed Mar 18 10:21:52 2026 as: nmap -vv -sC -sV -p- -T5 -oG logs/nmap.log -Pn localhost
+# Ports scanned: TCP(65535;1-65535) UDP(0;) SCTP(0;) PROTOCOLS(0;)
+Host: 127.0.0.1 (localhost)	Status: Up
+Host: 127.0.0.1 (localhost)	Ports: 22/open/tcp//ssh//OpenSSH 8.9p1 Ubuntu 3ubuntu0.14 (Ubuntu Linux; protocol 2.0)/, 80/open/tcp//http//nginx 1.27.5/, 6010/open/tcp//x11?///, 8000/open/tcp//http-alt//uvicorn/, 8080/open/tcp//http-proxy//uvicorn/, 9000/open/tcp//cslistener?///, 27017/open/tcp//mongod?///	Ignored State: closed (65528)
+# Nmap done at Wed Mar 18 10:22:55 2026 -- 1 IP address (1 host up) scanned in 62.67 seconds

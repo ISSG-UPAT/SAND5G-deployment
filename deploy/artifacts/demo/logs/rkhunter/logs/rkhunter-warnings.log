@@ -1,0 +1,5 @@
+Warning: The SSH configuration option 'PermitRootLogin' has not been set.
+         The default value may be 'yes', to allow root access.
+Warning: Suspicious file types found in /dev:
+         /dev/shm/mongoc-287723: data
+         /dev/shm/mongoc-287724: data

@@ -1,0 +1,1429 @@
+# Nmap 7.98 scan initiated Wed Mar 18 12:35:31 2026 as: nmap -sC -sV -vv -Pn -oN nmap.log 10.1.6.201
+Nmap scan report for honeypot.upat (10.1.6.201)
+Host is up, received user-set (0.081s latency).
+Scanned at 2026-03-18 12:35:31 EET for 2627s
+Not shown: 141 closed tcp ports (conn-refused)
+Bug in ganglia-info: no string output.
+Bug in ganglia-info: no string output.
+PORT      STATE SERVICE               REASON  VERSION
+21/tcp    open  ftp                   syn-ack vsftpd 2.0.8 or later
+| ftp-anon: Anonymous FTP login allowed (FTP code 230)
+|_Can't get directory listing: PASV IP 192.168.0.2 is not the same as 10.1.6.201
+22/tcp    open  ssh                   syn-ack OpenSSH 8.9p1 Ubuntu 3ubuntu0.10 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   1024 06:d3:48:a4:fe:f3:01:f7:bc:5d:a4:07:76:36:42:55 (DSA)
+| ssh-dss AAAAB3NzaC1kc3MAAACBAOVpizXTzB5oLSnWF4UBhciLkq+wmyxG2qZTHpZTHFbeQLC+fE11HYJJFsAsbOd/QOGT9Je/9jrxPwyPst8Yfx0ocaRIv26UvZulx44ci9QRvdCo3d/we8NbC1hNQMUW5h6OtYItALebYJbN3OCaTAojBWOQYdra3qQtLyb6yWJnAAAAFQCJb/yPR/pOw6ChUqRALSwnjTgadQAAAIEAmsMFiP4h1LkhYLeLq63bXz9OpEdVjIVweSPP3NYyq0M6w063zXCIU+epXODBltfmktWhEel6tADkzQi9fbSsjjdzh8GkSlkkkjsu2B/gIZMS73zpvZaFFxo2DkRgzmUZqt/xZ97TrJ7noxbk3j9OBeGNxvSHt+EeVsLjYGHlWl8AAACAJDuJ44OJMKFeuXnhJ+OyOfBt3yvrLKjCRmh98dgJNLXETcR8doZZkRe4iRhXWutqSuwxVV9fJy/x0pAxq/Arcy3vGddMVeZpI9QTcfJW5sAgSK1MVWHt7qMZLm4dxqZhpzkrPfucZDxj6hPg8nj9OofLZ+FouhgC8e0eDqrashI=
+|   2048 38:d3:83:86:58:c7:2b:f8:a8:ca:ac:72:4f:e3:8f:3b (RSA)
+| ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC+CJkIKCzZu2rtOkqj5YhfCImkqu/YAYq4Yw9IayfcYOt88zKt8MEnK2WEAnf3rCDLdrsNAZQcHGfEjr37VJKxVygRshrSHLOByVbI1B/oH1jDbgY+57HCcKrMBWy7zpL5dWVYKR5Ol1Oe15aPpQcJ26DbAdUUv9xZu8mLYcp0xZjeEz26SkeAxzJh63PUMYeI63jca+Jk2t/x7zBt9SqATTyJQUnUZLU0ucDei4l3gEOoS36FA7WgK5Vmpy9bhSmmRR/FwIbMKgXQcy1XvRpjL4SeiWcsIoYRmyate6gDR2ZvavXnWkNbQAh94t9Yi6VbIijZByV+a22cILf7mRLR
+|   256 6d:a8:20:24:b8:af:30:0c:00:20:7c:7f:fd:42:5c:4c (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEFf/UTrm1RP/PwhvF+tFNRI73wbCpy+Zhg4oIDWFGVkwuKjddH4h0hTLorU5P/NaXSwwAqlvWq48QpJgzyqSRM=
+|   256 db:fc:72:05:ed:bc:57:87:bb:a9:e0:a4:33:b4:71:1e (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO8QSjsDBXmuZFGRY/09MmiAIu0u++sIuFIZeDLyiu9f
+23/tcp    open  telnet?               syn-ack
+| fingerprint-strings: 
+|   DNSStatusRequestTCP, DNSVersionBindReqTCP, JavaRMI, LANDesk-RC, LDAPBindReq, NULL, NotesRPC, RPCCheck, TerminalServer, WMSRequest, X11Probe, afp, giop, tn3270: 
+|     login:
+|   FourOhFourRequest, GenericLines, HTTPOptions, LDAPSearchReq, RTSPRequest: 
+|     login: 
+|     Password: 
+|     Login incorrect
+|     login:
+|   GetRequest: 
+|     login: 
+|     Password: 
+|     programs included with the Debian GNU/Linux system are free software;
+|     exact distribution terms for each program are described in the
+|     individual files in /usr/share/doc/*/copyright.
+|     Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+|     permitted by applicable law.
+|     [4hGET / HTTP/1.0@ubuntu:~$
+|   Help, Kerberos, LPDString, SSLSessionReq, TerminalServerCookie: 
+|     login: 
+|     Password:
+|   SIPOptions: 
+|     login: 
+|     Password: 
+|     Login incorrect
+|     login: Password: 
+|     Login incorrect
+|     login: Password: 
+|     Login incorrect
+|     login: Password: 
+|     Login incorrect
+|     login: Password: 
+|     Login incorrect
+|_    login: Password:
+25/tcp    open  smtp                  syn-ack Exim smtpd 4.97
+|_smtp-commands: server.a74568a74ecf.com Hello honeypot.upat [10.1.6.2], SIZE 52428800, AUTH LOGIN PLAIN
+42/tcp    open  tcpwrapped            syn-ack
+80/tcp    open  http                  syn-ack aiohttp 3.8.6 (Python 3.11)
+|_http-server-header: Python/3.11 aiohttp/3.8.6
+|_http-favicon: Unknown favicon MD5: E467554976AD3162EEC9DFBF83E2C324
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+|_http-title: ownCloud
+81/tcp    open  http                  syn-ack nginx
+110/tcp   open  pop3?                 syn-ack
+| fingerprint-strings: 
+|   DNSStatusRequestTCP, DNSVersionBindReqTCP, JavaRMI, Kerberos, LANDesk-RC, LDAPBindReq, LDAPSearchReq, NCP, NULL, NotesRPC, RPCCheck, SMBProgNeg, SSLSessionReq, TLSSessionReq, TerminalServer, TerminalServerCookie, WMSRequest, X11Probe: 
+|     +OK POP3 server ready
+|   FourOhFourRequest, GenericLines, GetRequest, HTTPOptions, RTSPRequest: 
+|     +OK POP3 server ready
+|     -ERR Unknown command
+|     -ERR Unknown command
+|   Help, LPDString: 
+|     +OK POP3 server ready
+|     -ERR Unknown command
+|   SIPOptions: 
+|     +OK POP3 server ready
+|     -ERR Unknown command
+|     -ERR Unknown command
+|     -ERR Unknown command
+|     -ERR Unknown command
+|     -ERR Unknown command
+|     -ERR Unknown command
+|     -ERR Unknown command
+|     -ERR Unknown command
+|     -ERR Unknown command
+|     -ERR Unknown command
+|_    -ERR Unknown command
+135/tcp   open  msrpc?                syn-ack
+143/tcp   open  imap                  syn-ack
+|_imap-capabilities: IMAP4rev1 AUTH=PLAINA0001 OK CAPABILITY completed
+| fingerprint-strings: 
+|   GenericLines, GetRequest: 
+|     * OK IMAP4rev1 Server Ready
+|     invalid command
+|     invalid command
+|   NULL: 
+|_    * OK IMAP4rev1 Server Ready
+443/tcp   open  ssl/http              syn-ack Golang net/http server
+| ssl-cert: Subject: organizationName=Internet Widgits Pty Ltd/stateOrProvinceName=Some-State/countryName=AU
+| Issuer: organizationName=Internet Widgits Pty Ltd/stateOrProvinceName=Some-State/countryName=AU
+| Public Key type: rsa
+| Public Key bits: 4096
+| Signature Algorithm: sha512WithRSAEncryption
+| Not valid before: 2025-08-15T18:38:17
+| Not valid after:  2035-08-13T18:38:17
+| MD5:     fad8 1dd2 e048 df58 09ec 812d 2fcf c54a
+| SHA-1:   965a 11be c1e0 4539 bdb5 c798 17b3 8310 60cd 1c71
+| SHA-256: ac20 60f5 d90d 01fb 445b 0dcd 41a8 b733 bbb5 00b3 76d2 3562 6af8 59d8 a2a9 8f47
+| -----BEGIN CERTIFICATE-----
+| MIIFazCCA1OgAwIBAgIUb1u1+3CNz4FxxDfmK2u4B2tvoRMwDQYJKoZIhvcNAQEN
+| BQAwRTELMAkGA1UEBhMCQVUxEzARBgNVBAgMClNvbWUtU3RhdGUxITAfBgNVBAoM
+| GEludGVybmV0IFdpZGdpdHMgUHR5IEx0ZDAeFw0yNTA4MTUxODM4MTdaFw0zNTA4
+| MTMxODM4MTdaMEUxCzAJBgNVBAYTAkFVMRMwEQYDVQQIDApTb21lLVN0YXRlMSEw
+| HwYDVQQKDBhJbnRlcm5ldCBXaWRnaXRzIFB0eSBMdGQwggIiMA0GCSqGSIb3DQEB
+| AQUAA4ICDwAwggIKAoICAQC8Nz9i/n02uIfo3WlT7JfurQSfv08hq+ZpYUoGI0xR
+| IlM8pIisDqKz6SVTxLZY7sMoDnT/DvAD36cxBRzXV/3PDUmJKaa16CcgpPdn6XYl
+| ICBsk0Nyib/NRGEWuM8hateWXzt7NPbAr1Xclbp+Z2v7wBb6V9MH3jjxs1nwshiu
+| Yw16Cr5PdI2U6eY3t66it8oAqt9M0u5nCiaT/1lCdo5wHDpx7LR94VSpadX3uru8
+| FsRiLGYCfeEVzTj1oYZTWb7mW9LS8pGR6ul7cA1O768YOnXNj4mPfW+jr8Uu1/30
+| uL/su9Y4j6Db8ZTiMGuXCcdU9EbJm0R9l2dx+OJD66Hsk0m4DXjCGgmsudeiMBp8
+| qUym3HZd1DIe33sUBr8zFsPgSpJ5WYEE2Z3/IJ9Q8mwTw/5zGpH6xbk99NVDUWUV
+| A8bTXxjoiKI5s3w5Eij3zqttUoMn6N3kU3+b1OS6hdynSCz5a4gti5JVtsYcJht7
+| UBq6/Lvh0tJEvqrGKmGN03aj0sV9SqsfZYrkVK3mpPHbIJBy/Gmssc0JWKo17Af2
+| v9a2xQIzCGiAEB2cXRmWrxbJzIqrtTPcPnBMAp6WtAqhcIpmn7Wnr6f0D3Mb6Eu4
+| M5iLStRB1nnMl4NI0NwRBgHVV/L8oF6CrTitSQRfmQak655v5zmdjgZ59VXUc1Lt
+| swIDAQABo1MwUTAdBgNVHQ4EFgQUjlX1gwG4gul7FL1O7YRvkgKOqs8wHwYDVR0j
+| BBgwFoAUjlX1gwG4gul7FL1O7YRvkgKOqs8wDwYDVR0TAQH/BAUwAwEB/zANBgkq
+| hkiG9w0BAQ0FAAOCAgEAFD8T0ovJih85XphfFehYxmjab48xJ58M2wpuGYxcCQZP
+| ygA2ybToYp9xI92tOqKwy4RthXYSfc0nXE4XwCh0/ZaWbGpxLdZRahZi+riEGY50
+| Wb0or4gZAtt3vhYVyq8l3pk/jqfq2CV/RCcXnwVC5FvOmOX6VguMH3aPIo/VRuci
+| Ti/6EvJPOf3hfVLvAKttFl2oyHt4o1+PHIvfMRZEFoiv2SzfDC6laEkWWr/eWwxa
+| GSFI47gIwdm7RQvA5DNp4Q7f1Gj5TwuFH9EWJ+xbsiyEJKUqrd4pRMZuYZmSOtW3
+| /cQ0TLSjVeDQ4B7JvtaEDtwsm/zVXXWr9ayq4AQsinGWqIAp5cBdI8cEF7CZTHj7
+| ugTx9S/cq66NpZXUjCPsQGGmCe9OFyudoPYHNDn1nL24f81BmUsg8/C+mY5lN4+N
+| aCi/DHe43H1thCESH3KZ2Ihx84n4f3awUvcYvGfwQHHjiXsY/W3IhHl3/U6Eoqpg
+| k4v7B3ozxw8cM2WWOBDmpRLTqa76gLjmJPLAZvOxLuSYqt03z4gMbkPlIzDcAQ/z
+| avg4V5AMCXr2S0OHggEoOD2LUzUVbAtkI87CjrjigNx0OQYsdeUBqSteNZW/rwZA
+| vEwtzHvaT8i5LPjq+JyZ4wdVRiDHvorAjTc8UUYpOPZ+3D5k+matvhR75TQfLhc=
+|_-----END CERTIFICATE-----
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+|_http-title: Site doesn't have a title.
+|_http-favicon: Unknown favicon MD5: D41D8CD98F00B204E9800998ECF8427E
+| fingerprint-strings: 
+|   FourOhFourRequest, GetRequest, HTTPOptions: 
+|     HTTP/1.0 200 OK
+|     Date: Wed, 18 Mar 2026 10:35:44 GMT
+|     Content-Length: 0
+|   GenericLines, Help, LPDString, RTSPRequest, SIPOptions, SSLSessionReq, Socks5: 
+|     HTTP/1.1 400 Bad Request
+|     Content-Type: text/plain; charset=utf-8
+|     Connection: close
+|     Request
+|   OfficeScan: 
+|     HTTP/1.1 400 Bad Request: missing required Host header
+|     Content-Type: text/plain; charset=utf-8
+|     Connection: close
+|_    Request: missing required Host header
+|_ssl-date: TLS randomness does not represent time
+445/tcp   open  microsoft-ds          syn-ack Windows 7 Professional 7600 microsoft-ds
+| fingerprint-strings: 
+|   SMBProgNeg: 
+|_    SMBr
+465/tcp   open  smtps?                syn-ack
+|_smtp-commands: Microsoft ESMTP MAIL service ready Hello honeypot.upat, AUTH PLAIN LOGIN CRAM-MD5, EHLO
+|_ssl-date: TLS randomness does not represent time
+| ssl-cert: Subject: commonName=*/organizationName=None/stateOrProvinceName=None/countryName=US/organizationalUnitName=None/localityName=None
+| Issuer: commonName=*/organizationName=None/stateOrProvinceName=None/countryName=US/organizationalUnitName=None/localityName=None
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha1WithRSAEncryption
+| Not valid before: 2026-03-18T04:01:37
+| Not valid after:  2027-03-18T04:01:37
+| MD5:     5e7b 383e 01b4 cc15 ca68 42f1 4677 5f81
+| SHA-1:   e2f6 88c0 7080 b88c e1eb 990a 0d0f 1f99 7020 409a
+| SHA-256: bd57 efda 0363 1f7b 1309 3e12 0084 ef46 5a43 0120 50c2 b45e 0d11 668e 9c01 7a0e
+| -----BEGIN CERTIFICATE-----
+| MIIDHjCCAgYCAQAwDQYJKoZIhvcNAQEFBQAwVTEKMAgGA1UEAwwBKjELMAkGA1UE
+| BhMCVVMxDTALBgNVBAgMBE5vbmUxDTALBgNVBAcMBE5vbmUxDTALBgNVBAoMBE5v
+| bmUxDTALBgNVBAsMBE5vbmUwHhcNMjYwMzE4MDQwMTM3WhcNMjcwMzE4MDQwMTM3
+| WjBVMQowCAYDVQQDDAEqMQswCQYDVQQGEwJVUzENMAsGA1UECAwETm9uZTENMAsG
+| A1UEBwwETm9uZTENMAsGA1UECgwETm9uZTENMAsGA1UECwwETm9uZTCCASIwDQYJ
+| KoZIhvcNAQEBBQADggEPADCCAQoCggEBAJiizvIxkd/VEmkRFpPUus95/HmmhRM6
+| wOsTPWpuB0EGUVEkK1uuF+jNCtHfYvOfGsqdzp4XruhfPTuTATYu0/fkn5Iipr96
+| qF3xeCYoyssrfmE1KCLZtW0Z3Hmbcrvf27EwyYOq8LgRPW/Gqpc7mI1zefsKzhVj
+| sUURb9ggkSPB1IActHLrHMgxA8BYprJi/Uidw42vKlyvylctRakS9VFJ+gOlDGra
+| PZrUA7AJlqner3Rro0+Mi/22Idfs8d9iQ7h4P2rr/cs7hx4qH0AzY/fhDYs4M+P/
+| wVtx9Xethu6Bl3PztdzxAeHg8Q6rhtCLvMvvvAbX7C3wmvrxRGts80UCAwEAATAN
+| BgkqhkiG9w0BAQUFAAOCAQEAcUlY0KQDmvsZrhqT/tl8QtBwKHrf21NWr4KFUKcL
+| mTO0LANGFTYuFxA1flAzEExB6bwTsCpiTJC1OxcFzi591lTPPVlCVJLdwRSFFwhq
+| UgLlmYm8bAj5xuxjyv6Y+A8y9STWI2HYibgVy7C+mcHhLMk1vobMf16msmMJ0+O5
+| lTOR2n1fup0Vl1t4mr8Nktno72JkL1rc1jLtWS1QMSzTV2YnOzsrOXuXWJsJCT5b
+| sfnBcO9HTK5DqZxMUNB+0ZAZ87/D5VXkuhgqP1eWSIkZgZ0RlGjEgnjLBx4N5Bf4
+| 9yJnAJIg0z9hc8Htr6mtUxsLFsFQbXVu7o5NZhuQukS46w==
+|_-----END CERTIFICATE-----
+587/tcp   open  smtp                  syn-ack Exim smtpd 4.97
+|_smtp-commands: server.a74568a74ecf.com Hello honeypot.upat [10.1.6.2], SIZE 52428800, AUTH LOGIN PLAIN
+631/tcp   open  http                  syn-ack TwistedWeb httpd 22.10.0
+|_http-server-header: Lexmark_Web_Server
+| http-methods: 
+|_  Supported Methods: GET HEAD POST
+|_http-title: 500 - Request did not return bytes
+993/tcp   open  imaps?                syn-ack
+| ssl-cert: Subject: commonName=*/organizationName=None/stateOrProvinceName=None/countryName=US/organizationalUnitName=None/localityName=None
+| Issuer: commonName=*/organizationName=None/stateOrProvinceName=None/countryName=US/organizationalUnitName=None/localityName=None
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha1WithRSAEncryption
+| Not valid before: 2026-03-18T04:01:40
+| Not valid after:  2027-03-18T04:01:40
+| MD5:     71e2 a535 3235 9a62 5c4b b10f d695 5a63
+| SHA-1:   f871 0e07 802c 3755 21f5 15b7 92f3 7e5d 1eba 199d
+| SHA-256: 4783 e925 dd16 4d6e e61f a79e 4b72 d7fd 14ff 44db aa0d e10f b5cc b884 27e0 dca9
+| -----BEGIN CERTIFICATE-----
+| MIIDHjCCAgYCAQAwDQYJKoZIhvcNAQEFBQAwVTEKMAgGA1UEAwwBKjELMAkGA1UE
+| BhMCVVMxDTALBgNVBAgMBE5vbmUxDTALBgNVBAcMBE5vbmUxDTALBgNVBAoMBE5v
+| bmUxDTALBgNVBAsMBE5vbmUwHhcNMjYwMzE4MDQwMTQwWhcNMjcwMzE4MDQwMTQw
+| WjBVMQowCAYDVQQDDAEqMQswCQYDVQQGEwJVUzENMAsGA1UECAwETm9uZTENMAsG
+| A1UEBwwETm9uZTENMAsGA1UECgwETm9uZTENMAsGA1UECwwETm9uZTCCASIwDQYJ
+| KoZIhvcNAQEBBQADggEPADCCAQoCggEBAMhbsNHXQ3waxfnms+wDF4+KAILt9lw/
+| 45XDl/Twy4USmKNs0N8OoV04FfMqgHT4q2AeFL2rjAo+vLDBGxHsjSU51bw1kQ+D
+| eqHlEdhGjpw2it0PLWeuj/PZti2ct4O8hglodu5xZIS043Q/TpIZRjDwyLBMlXeh
+| osTKvMUVJTTEivUZmYe0L7SnxcCZiaDP1FCMiZsa+OfL1GrRAx0fkz2lM5ESyIRw
+| eXauaFxqBREhxmPsVEQhpSRaV+luFY9HCZriXmk4z4Eohtmlm8CxhDHj+om8bZG4
+| Myua/FnrNlfwli7PoYTYbzY2A4hw46a3BbR9zgnFZ8fHrjnWW5eI3pMCAwEAATAN
+| BgkqhkiG9w0BAQUFAAOCAQEAg4NY8ltzQ6VnmWqTGdd2hK1Xswash4cdg4/ztHS6
+| JaWPecSkBlr3R36c5NX/vEXggesvW7XU3cAAH4ShOkDio0fq9xx0v7C+TKwxABJe
+| lQUIuRFbvNJ2W0uqYjqgtaFPh7g5IhH3FMabCAiFaod6bTz8rrtnAnqpRCcT8ovO
+| vI0icQ36yzq2CYsnlF8FXNxMEYBybxc3K9uHU/ppIBK86aqf8AgF3mdhdEcimQ8q
+| B63J3bfQwH/Eln1B3IF7whXgfLF/ePesyN/+9U5dgmBpvckurKgFFYMNdEdbW9mA
+| oPU1hUxkdvZcs+djPCnqVM+W+pjs00q+y9JAVNgldu/V4w==
+|_-----END CERTIFICATE-----
+|_imap-capabilities: IMAP4rev1 AUTH=PLAINA0001 OK CAPABILITY completed
+|_ssl-date: TLS randomness does not represent time
+995/tcp   open  pop3s?                syn-ack
+|_ssl-date: TLS randomness does not represent time
+| ssl-cert: Subject: commonName=*/organizationName=None/stateOrProvinceName=None/countryName=US/organizationalUnitName=None/localityName=None
+| Issuer: commonName=*/organizationName=None/stateOrProvinceName=None/countryName=US/organizationalUnitName=None/localityName=None
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha1WithRSAEncryption
+| Not valid before: 2026-03-18T04:01:38
+| Not valid after:  2027-03-18T04:01:38
+| MD5:     d633 29f1 6562 94a0 6533 f914 7dac 6fa2
+| SHA-1:   5f74 aac1 3ad6 6031 2c68 03a9 5473 2bb2 a026 2096
+| SHA-256: b8f9 ef70 ec2a 8214 621f ee6f 0e76 034b 4a1f 7fca 95a1 b874 c452 2a01 1c29 f6b3
+| -----BEGIN CERTIFICATE-----
+| MIIDHjCCAgYCAQAwDQYJKoZIhvcNAQEFBQAwVTEKMAgGA1UEAwwBKjELMAkGA1UE
+| BhMCVVMxDTALBgNVBAgMBE5vbmUxDTALBgNVBAcMBE5vbmUxDTALBgNVBAoMBE5v
+| bmUxDTALBgNVBAsMBE5vbmUwHhcNMjYwMzE4MDQwMTM4WhcNMjcwMzE4MDQwMTM4
+| WjBVMQowCAYDVQQDDAEqMQswCQYDVQQGEwJVUzENMAsGA1UECAwETm9uZTENMAsG
+| A1UEBwwETm9uZTENMAsGA1UECgwETm9uZTENMAsGA1UECwwETm9uZTCCASIwDQYJ
+| KoZIhvcNAQEBBQADggEPADCCAQoCggEBAKxTjqzKMpXl5dPiPX5bNV9953lNx3VN
+| 3PY+bwkLhyYjNUcAIebrEEDgAsMSF7fnwvvPbKiHd1IiqZjR+L7j0Io0TdHm47Mq
+| thoAYPJWXp8bxhZXfIVSVwAhblHaMPryTDwSgPa/BPVBAf0DYlzoKCE8XWxyopT3
+| fDynS8bAN67I78SvlJcbpQGkHwW/GsKpXSyiQyybwyUy0vWx6R9Bu+s91Xf3aazM
+| 9LaojS8Wn5CY20ZaxdB/Uavjsbti9Jsxs+mKNP5L2QNGcn9NrN9K3Cz4GKfS8utf
+| xFQ5DaJ9b2WA85vFU69yEOOOkYT5C1/RaTuU50Ds4GrxVEMgHB7EpzsCAwEAATAN
+| BgkqhkiG9w0BAQUFAAOCAQEAmKsVjf/qxGWh0PGKYsC36vQq++0dEq3Wlyvwd3zV
+| bnJIaEwydMXf2I6umnToK4F0nx0RPMLCNU2AEt0qMtbz9EDNMRuyW113snUOTU3g
+| S3bJrHbyvAQhgTCb/leL888bF6QpCqR8zfql+nkZnBiGtVZqyLSpb8s5lTmuo6Qs
+| vbatxLvptKaPes44vzZa7iJ/XNKhQwlYulFAHplCoSK0V1p6vSmGmC+M/TpUWmvR
+| rS4np1YJDxfcxlh+XwEwliGiAf7zvifoeMsBCyRJIkP7d5BCRks89sku/TmAP/Tu
+| sHVlt+TQ43Xd/pdvJhuE9BS/PqipyYgltHdlUc6eDTZbXg==
+|_-----END CERTIFICATE-----
+1024/tcp  open  kdm?                  syn-ack
+1025/tcp  open  NFS-or-IIS?           syn-ack
+1026/tcp  open  LSA-or-nterm?         syn-ack
+1027/tcp  open  IIS?                  syn-ack
+1028/tcp  open  unknown               syn-ack
+1029/tcp  open  ms-lsa?               syn-ack
+1030/tcp  open  iad1?                 syn-ack
+1031/tcp  open  iad2?                 syn-ack
+1032/tcp  open  iad3?                 syn-ack
+1033/tcp  open  netinfo?              syn-ack
+1034/tcp  open  zincite-a?            syn-ack
+1035/tcp  open  multidropper?         syn-ack
+1036/tcp  open  nsstp?                syn-ack
+1037/tcp  open  ams?                  syn-ack
+1038/tcp  open  mtqp?                 syn-ack
+1039/tcp  open  sbl?                  syn-ack
+1040/tcp  open  netsaint?             syn-ack
+1041/tcp  open  danf-ak2?             syn-ack
+1042/tcp  open  afrog?                syn-ack
+1043/tcp  open  boinc?                syn-ack
+1044/tcp  open  dcutility?            syn-ack
+1045/tcp  open  fpitp?                syn-ack
+1046/tcp  open  wfremotertm?          syn-ack
+1047/tcp  open  neod1?                syn-ack
+1048/tcp  open  neod2?                syn-ack
+1049/tcp  open  td-postman?           syn-ack
+1050/tcp  open  java-or-OTGfileshare? syn-ack
+1051/tcp  open  optima-vnet?          syn-ack
+1052/tcp  open  ddt?                  syn-ack
+1053/tcp  open  remote-as?            syn-ack
+1054/tcp  open  brvread?              syn-ack
+1055/tcp  open  ansyslmd?             syn-ack
+1056/tcp  open  vfo?                  syn-ack
+1057/tcp  open  startron?             syn-ack
+1058/tcp  open  nim?                  syn-ack
+1059/tcp  open  nimreg?               syn-ack
+1060/tcp  open  polestar?             syn-ack
+1061/tcp  open  kiosk?                syn-ack
+1062/tcp  open  veracity?             syn-ack
+1063/tcp  open  kyoceranetdev?        syn-ack
+1064/tcp  open  jstel?                syn-ack
+1065/tcp  open  syscomlan?            syn-ack
+1066/tcp  open  fpo-fns?              syn-ack
+1067/tcp  open  instl_boots?          syn-ack
+1068/tcp  open  instl_bootc?          syn-ack
+1069/tcp  open  cognex-insight?       syn-ack
+1070/tcp  open  gmrupdateserv?        syn-ack
+1071/tcp  open  bsquare-voip?         syn-ack
+1072/tcp  open  cardax?               syn-ack
+1073/tcp  open  bridgecontrol?        syn-ack
+1074/tcp  open  warmspotMgmt?         syn-ack
+1075/tcp  open  rdrmshc?              syn-ack
+1076/tcp  open  sns_credit?           syn-ack
+1077/tcp  open  imgames?              syn-ack
+1078/tcp  open  avocent-proxy?        syn-ack
+1079/tcp  open  asprovatalk?          syn-ack
+1080/tcp  open  socks5                syn-ack (Username/password authentication required)
+| socks-auth-info: 
+|_  Username and password
+1081/tcp  open  pvuniwien?            syn-ack
+1082/tcp  open  amt-esd-prot?         syn-ack
+1083/tcp  open  ansoft-lm-1?          syn-ack
+1084/tcp  open  ansoft-lm-2?          syn-ack
+1085/tcp  open  webobjects?           syn-ack
+1086/tcp  open  cplscrambler-lg?      syn-ack
+1087/tcp  open  cplscrambler-in?      syn-ack
+1088/tcp  open  cplscrambler-al?      syn-ack
+1089/tcp  open  ff-annunc?            syn-ack
+1090/tcp  open  ff-fms?               syn-ack
+1091/tcp  open  ff-sm?                syn-ack
+1092/tcp  open  obrpd?                syn-ack
+1093/tcp  open  proofd?               syn-ack
+1094/tcp  open  rootd?                syn-ack
+1095/tcp  open  nicelink?             syn-ack
+1096/tcp  open  cnrprotocol?          syn-ack
+1097/tcp  open  sunclustermgr?        syn-ack
+1098/tcp  open  rmiactivation?        syn-ack
+1099/tcp  open  rmiregistry?          syn-ack
+1100/tcp  open  mctp?                 syn-ack
+1102/tcp  open  adobeserver-1?        syn-ack
+1104/tcp  open  xrl?                  syn-ack
+1105/tcp  open  ftranhc?              syn-ack
+1106/tcp  open  isoipsigport-1?       syn-ack
+1107/tcp  open  isoipsigport-2?       syn-ack
+1108/tcp  open  ratio-adp?            syn-ack
+1110/tcp  open  nfsd-status?          syn-ack
+1111/tcp  open  lmsocialserver?       syn-ack
+1112/tcp  open  msql?                 syn-ack
+1113/tcp  open  ltp-deepspace?        syn-ack
+1114/tcp  open  mini-sql?             syn-ack
+1117/tcp  open  ardus-mtrns?          syn-ack
+1119/tcp  open  bnetgame?             syn-ack
+1121/tcp  open  rmpp?                 syn-ack
+1122/tcp  open  availant-mgr?         syn-ack
+1123/tcp  open  murray?               syn-ack
+1124/tcp  open  hpvmmcontrol?         syn-ack
+1126/tcp  open  hpvmmdata?            syn-ack
+1130/tcp  open  casp?                 syn-ack
+1131/tcp  open  caspssl?              syn-ack
+1132/tcp  open  kvm-via-ip?           syn-ack
+1137/tcp  open  trim?                 syn-ack
+1138/tcp  open  encrypted_admin?      syn-ack
+1141/tcp  open  mxomss?               syn-ack
+1145/tcp  open  x9-icue?              syn-ack
+1147/tcp  open  capioverlan?          syn-ack
+1148/tcp  open  elfiq-repl?           syn-ack
+1149/tcp  open  bvtsonar?             syn-ack
+1151/tcp  open  unizensus?            syn-ack
+1152/tcp  open  winpoplanmess?        syn-ack
+1154/tcp  open  resacommunity?        syn-ack
+1163/tcp  open  sddp?                 syn-ack
+1164/tcp  open  qsm-proxy?            syn-ack
+1165/tcp  open  qsm-gui?              syn-ack
+1166/tcp  open  qsm-remote?           syn-ack
+1169/tcp  open  tripwire?             syn-ack
+1174/tcp  open  fnet-remote-ui?       syn-ack
+1175/tcp  open  dossier?              syn-ack
+1183/tcp  open  llsurfup-http?        syn-ack
+1185/tcp  open  catchpole?            syn-ack
+1186/tcp  open  mysql-cluster?        syn-ack
+1187/tcp  open  alias?                syn-ack
+1192/tcp  open  caids-sensor?         syn-ack
+1198/tcp  open  cajo-discovery?       syn-ack
+1199/tcp  open  dmidi?                syn-ack
+1201/tcp  open  nucleus-sand?         syn-ack
+1213/tcp  open  mpc-lifenet?          syn-ack
+1216/tcp  open  etebac5?              syn-ack
+1217/tcp  open  hpss-ndapi?           syn-ack
+1218/tcp  open  aeroflight-ads?       syn-ack
+1233/tcp  open  univ-appserver?       syn-ack
+1234/tcp  open  hotline?              syn-ack
+1236/tcp  open  bvcontrol?            syn-ack
+1244/tcp  open  isbconference1?       syn-ack
+1247/tcp  open  visionpyramid?        syn-ack
+1248/tcp  open  hermes?               syn-ack
+1259/tcp  open  opennl-voice?         syn-ack
+1271/tcp  open  excw?                 syn-ack
+1272/tcp  open  cspmlockmgr?          syn-ack
+1277/tcp  open  miva-mqs?             syn-ack
+1287/tcp  open  routematch?           syn-ack
+1296/tcp  open  dproxy?               syn-ack
+1300/tcp  open  h323hostcallsc?       syn-ack
+1301/tcp  open  ci3-software-1?       syn-ack
+1309/tcp  open  jtag-server?          syn-ack
+1310/tcp  open  husky?                syn-ack
+1311/tcp  open  rxmon?                syn-ack
+1322/tcp  open  novation?             syn-ack
+1328/tcp  open  ewall?                syn-ack
+1334/tcp  open  writesrv?             syn-ack
+1352/tcp  open  lotusnotes?           syn-ack
+1417/tcp  open  timbuktu-srv1?        syn-ack
+1433/tcp  open  ms-sql-s              syn-ack Microsoft SQL Server 2000 8.00.528.00; SP1+
+| ms-sql-info: 
+|   10.1.6.201:1433: 
+|     Version: 
+|       name: Microsoft SQL Server 2000 SP1+
+|       number: 8.00.528.00
+|       Product: Microsoft SQL Server 2000
+|       Service pack level: SP1
+|       Post-SP patches applied: true
+|_    TCP port: 1433
+1434/tcp  open  ms-sql-m?             syn-ack
+1443/tcp  open  ies-lm?               syn-ack
+1455/tcp  open  esl-lm?               syn-ack
+1461/tcp  open  ibm_wrless_lan?       syn-ack
+1494/tcp  open  citrix-ica?           syn-ack
+1500/tcp  open  vlsi-lm?              syn-ack
+1501/tcp  open  sas-3?                syn-ack
+1503/tcp  open  imtc-mcs?             syn-ack
+1521/tcp  open  oracle?               syn-ack
+1524/tcp  open  ingreslock?           syn-ack
+1533/tcp  open  virtual-places?       syn-ack
+1556/tcp  open  veritas_pbx?          syn-ack
+1580/tcp  open  tn-tl-r1?             syn-ack
+1583/tcp  open  simbaexpress?         syn-ack
+1594/tcp  open  sixtrak?              syn-ack
+1600/tcp  open  issd?                 syn-ack
+1641/tcp  open  invision?             syn-ack
+1658/tcp  open  sixnetudr?            syn-ack
+1666/tcp  open  netview-aix-6?        syn-ack
+1687/tcp  open  nsjtp-ctrl?           syn-ack
+1688/tcp  open  nsjtp-data?           syn-ack
+1700/tcp  open  mps-raft?             syn-ack
+1717/tcp  open  fj-hdnet?             syn-ack
+1718/tcp  open  h323gatedisc?         syn-ack
+1719/tcp  open  h323gatestat?         syn-ack
+1720/tcp  open  h323q931?             syn-ack
+1721/tcp  open  caicci?               syn-ack
+1723/tcp  open  pptp                  syn-ack linux (Firmware: 1)
+| fingerprint-strings: 
+|   DNSStatusRequestTCP, DNSVersionBindReqTCP, GenericLines, RPCCheck, SSLSessionReq, TerminalServerCookie: 
+|     local
+|_    linux
+1755/tcp  open  wms?                  syn-ack
+1761/tcp  open  landesk-rc?           syn-ack
+1782/tcp  open  hp-hcip?              syn-ack
+1783/tcp  open  unknown               syn-ack
+1801/tcp  open  msmq?                 syn-ack
+1805/tcp  open  enl-name?             syn-ack
+1812/tcp  open  radius?               syn-ack
+1839/tcp  open  netopia-vo1?          syn-ack
+1840/tcp  open  netopia-vo2?          syn-ack
+1862/tcp  open  mysql-cm-agent?       syn-ack
+1863/tcp  open  msnp?                 syn-ack
+1864/tcp  open  paradym-31?           syn-ack
+1875/tcp  open  westell-stats?        syn-ack
+1900/tcp  open  upnp?                 syn-ack
+1914/tcp  open  elm-momentum?         syn-ack
+1935/tcp  open  rtmp?                 syn-ack
+1947/tcp  open  sentinelsrm?          syn-ack
+1971/tcp  open  netop-school?         syn-ack
+1972/tcp  open  intersys-cache?       syn-ack
+1974/tcp  open  drp?                  syn-ack
+1984/tcp  open  bigbrother?           syn-ack
+1998/tcp  open  x25-svc-port?         syn-ack
+1999/tcp  open  tcp-id-port?          syn-ack
+2000/tcp  open  cisco-sccp?           syn-ack
+2001/tcp  open  dc?                   syn-ack
+2002/tcp  open  globe?                syn-ack
+2003/tcp  open  finger?               syn-ack
+|_finger: 
+2004/tcp  open  mailbox?              syn-ack
+2005/tcp  open  deslogin?             syn-ack
+2006/tcp  open  invokator?            syn-ack
+2007/tcp  open  dectalk?              syn-ack
+2008/tcp  open  conf?                 syn-ack
+2009/tcp  open  news?                 syn-ack
+2010/tcp  open  search?               syn-ack
+2013/tcp  open  raid-am?              syn-ack
+2020/tcp  open  xinupageserver?       syn-ack
+2021/tcp  open  servexec?             syn-ack
+2022/tcp  open  down?                 syn-ack
+2030/tcp  open  device2?              syn-ack
+2033/tcp  open  glogger?              syn-ack
+2034/tcp  open  scoremgr?             syn-ack
+2035/tcp  open  imsldoc?              syn-ack
+2038/tcp  open  objectmanager?        syn-ack
+2040/tcp  open  lam?                  syn-ack
+2041/tcp  open  interbase?            syn-ack
+2042/tcp  open  isis?                 syn-ack
+2043/tcp  open  isis-bcast?           syn-ack
+2045/tcp  open  cdfunc?               syn-ack
+2046/tcp  open  sdfunc?               syn-ack
+2047/tcp  open  dls?                  syn-ack
+2048/tcp  open  dls-monitor?          syn-ack
+2049/tcp  open  nfs?                  syn-ack
+2065/tcp  open  dlsrpn?               syn-ack
+2068/tcp  open  avocentkvm?           syn-ack
+2099/tcp  open  h2250-annex-g?        syn-ack
+2100/tcp  open  amiganetfs?           syn-ack
+2103/tcp  open  zephyr-clt?           syn-ack
+2105/tcp  open  eklogin?              syn-ack
+2106/tcp  open  ekshell?              syn-ack
+2107/tcp  open  msmq-mgmt?            syn-ack
+2111/tcp  open  kx?                   syn-ack
+2119/tcp  open  gsigatekeeper?        syn-ack
+2121/tcp  open  ccproxy-ftp?          syn-ack
+2126/tcp  open  pktcable-cops?        syn-ack
+2135/tcp  open  gris?                 syn-ack
+2144/tcp  open  lv-ffx?               syn-ack
+2160/tcp  open  apc-2160?             syn-ack
+2161/tcp  open  apc-agent?            syn-ack
+2170/tcp  open  eyetv?                syn-ack
+2179/tcp  open  vmrdp?                syn-ack
+2190/tcp  open  tivoconnect?          syn-ack
+2191/tcp  open  tvbus?                syn-ack
+2196/tcp  open  unknown               syn-ack
+2200/tcp  open  ici?                  syn-ack
+2222/tcp  open  EtherNetIP-1?         syn-ack
+2251/tcp  open  dif-port?             syn-ack
+2260/tcp  open  apc-2260?             syn-ack
+2288/tcp  open  netml?                syn-ack
+2301/tcp  open  compaqdiag?           syn-ack
+2323/tcp  open  3d-nfsd?              syn-ack
+2366/tcp  open  qip-login?            syn-ack
+2381/tcp  open  compaq-https?         syn-ack
+2382/tcp  open  ms-olap3?             syn-ack
+2383/tcp  open  ms-olap4?             syn-ack
+2393/tcp  open  ms-olap1?             syn-ack
+2394/tcp  open  ms-olap2?             syn-ack
+2399/tcp  open  fmpro-fdal?           syn-ack
+2401/tcp  open  cvspserver?           syn-ack
+2492/tcp  open  groove?               syn-ack
+2500/tcp  open  rtsserv?              syn-ack
+2522/tcp  open  windb?                syn-ack
+2525/tcp  open  ms-v-worlds?          syn-ack
+2557/tcp  open  nicetec-mgmt?         syn-ack
+2601/tcp  open  zebra?                syn-ack
+2602/tcp  open  ripd?                 syn-ack
+2604/tcp  open  ospfd?                syn-ack
+2605/tcp  open  bgpd?                 syn-ack
+2607/tcp  open  connection?           syn-ack
+2608/tcp  open  wag-service?          syn-ack
+2638/tcp  open  sybase?               syn-ack
+2701/tcp  open  sms-rcinfo?           syn-ack
+2702/tcp  open  sms-xfer?             syn-ack
+2710/tcp  open  sso-service?          syn-ack
+2717/tcp  open  pn-requester?         syn-ack
+2718/tcp  open  pn-requester2?        syn-ack
+2725/tcp  open  msolap-ptp2?          syn-ack
+2800/tcp  open  acc-raid?             syn-ack
+2809/tcp  open  corbaloc?             syn-ack
+2811/tcp  open  gsiftp?               syn-ack
+2869/tcp  open  icslap?               syn-ack
+2875/tcp  open  dxmessagebase2?       syn-ack
+2909/tcp  open  funk-dialout?         syn-ack
+2910/tcp  open  tdaccess?             syn-ack
+2920/tcp  open  roboeda?              syn-ack
+2967/tcp  open  symantec-av?          syn-ack
+2968/tcp  open  enpp?                 syn-ack
+2998/tcp  open  iss-realsec?          syn-ack
+3000/tcp  open  ppp?                  syn-ack
+| fingerprint-strings: 
+|   DNSStatusRequestTCP, DNSVersionBindReqTCP, Help, NCP, RPCCheck, RTSPRequest, SSLSessionReq, TerminalServerCookie: 
+|     HTTP/1.1 400 Bad Request
+|     content-length: 0
+|     connection: close
+|     date: Wed, 18 Mar 2026 10:43:34 GMT
+|   GenericLines: 
+|     HTTP/1.1 408 Request Timeout
+|     content-length: 0
+|     connection: close
+|     date: Wed, 18 Mar 2026 10:43:33 GMT
+|   GetRequest: 
+|     HTTP/1.0 201 Created
+|     content-length: 63
+|     date: Wed, 18 Mar 2026 10:43:34 GMT
+|     <html>
+|     <body>Authenticate through /auth first.</body>
+|     </html>
+|   HTTPOptions: 
+|     HTTP/1.0 404 Not Found
+|     content-length: 0
+|     date: Wed, 18 Mar 2026 10:43:34 GMT
+|   NULL: 
+|     HTTP/1.1 408 Request Timeout
+|     content-length: 0
+|     connection: close
+|_    date: Wed, 18 Mar 2026 10:43:28 GMT
+3001/tcp  open  nessus?               syn-ack
+3003/tcp  open  cgms?                 syn-ack
+3005/tcp  open  deslogin?             syn-ack
+3006/tcp  open  deslogind?            syn-ack
+3011/tcp  open  trusted-web?          syn-ack
+3017/tcp  open  event_listener?       syn-ack
+3030/tcp  open  arepa-cas?            syn-ack
+3031/tcp  open  eppc?                 syn-ack
+3052/tcp  open  powerchute?           syn-ack
+3071/tcp  open  csd-mgmt-port?        syn-ack
+3077/tcp  open  orbix-loc-ssl?        syn-ack
+3128/tcp  open  squid-http?           syn-ack
+3168/tcp  open  poweronnud?           syn-ack
+3211/tcp  open  avsecuremgmt?         syn-ack
+3221/tcp  open  xnm-clear-text?       syn-ack
+3260/tcp  open  iscsi?                syn-ack
+3261/tcp  open  winshadow?            syn-ack
+3268/tcp  open  globalcatLDAP?        syn-ack
+3269/tcp  open  globalcatLDAPssl?     syn-ack
+3283/tcp  open  netassistant?         syn-ack
+3300/tcp  open  ceph?                 syn-ack
+3301/tcp  open  tarantool?            syn-ack
+3306/tcp  open  mysql                 syn-ack MySQL 5.7.16
+| mysql-info: 
+|   Protocol: 10
+|   Version: 5.7.16
+|   Thread ID: 1729232896
+|   Capabilities flags: 41516
+|   Some Capabilities: Speaks41ProtocolNew, SupportsCompression, SupportsTransactions, LongColumnFlag, Support41Auth, ConnectWithDatabase
+|   Status: Autocommit
+|_  Salt: aaaaaaaa            
+3322/tcp  open  active-net?           syn-ack
+3323/tcp  open  active-net?           syn-ack
+3324/tcp  open  active-net?           syn-ack
+3325/tcp  open  active-net?           syn-ack
+3333/tcp  open  dec-notes?            syn-ack
+3351/tcp  open  btrieve?              syn-ack
+3367/tcp  open  satvid-datalnk?       syn-ack
+3369/tcp  open  satvid-datalnk?       syn-ack
+3370/tcp  open  satvid-datalnk?       syn-ack
+3371/tcp  open  satvid-datalnk?       syn-ack
+3372/tcp  open  msdtc?                syn-ack
+3390/tcp  open  dsc?                  syn-ack
+3404/tcp  open  unknown               syn-ack
+3476/tcp  open  nppmp?                syn-ack
+3493/tcp  open  nut?                  syn-ack
+3517/tcp  open  802-11-iapp?          syn-ack
+3527/tcp  open  beserver-msg-q?       syn-ack
+3546/tcp  open  unknown               syn-ack
+3551/tcp  open  apcupsd?              syn-ack
+3580/tcp  open  nati-svrloc?          syn-ack
+3659/tcp  open  apple-sasl?           syn-ack
+3689/tcp  open  rendezvous?           syn-ack
+3690/tcp  open  svn?                  syn-ack
+3703/tcp  open  adobeserver-3?        syn-ack
+3737/tcp  open  xpanel?               syn-ack
+3766/tcp  open  sitewatch-s?          syn-ack
+3784/tcp  open  bfd-control?          syn-ack
+3800/tcp  open  pwgpsi?               syn-ack
+3801/tcp  open  ibm-mgr?              syn-ack
+3809/tcp  open  apocd?                syn-ack
+3814/tcp  open  neto-dcs?             syn-ack
+3826/tcp  open  wormux?               syn-ack
+3827/tcp  open  netmpi?               syn-ack
+3828/tcp  open  neteh?                syn-ack
+3851/tcp  open  spectraport?          syn-ack
+3869/tcp  open  ovsam-mgmt?           syn-ack
+3871/tcp  open  avocent-adsap?        syn-ack
+3878/tcp  open  fotogcad?             syn-ack
+3880/tcp  open  igrs?                 syn-ack
+3889/tcp  open  dandv-tester?         syn-ack
+3905/tcp  open  mupdate?              syn-ack
+3914/tcp  open  listcrt-port-2?       syn-ack
+3918/tcp  open  pktcablemmcops?       syn-ack
+3920/tcp  open  exasoftport1?         syn-ack
+3945/tcp  open  emcads?               syn-ack
+3971/tcp  open  lanrevserver?         syn-ack
+3986/tcp  open  mapper-ws_ethd?       syn-ack
+3995/tcp  open  iss-mgmt-ssl?         syn-ack
+3998/tcp  open  dnx?                  syn-ack
+4000/tcp  open  remoteanything?       syn-ack
+4001/tcp  open  newoak?               syn-ack
+4002/tcp  open  mlchat-proxy?         syn-ack
+4003/tcp  open  pxc-splr-ft?          syn-ack
+4004/tcp  open  pxc-roid?             syn-ack
+4005/tcp  open  pxc-pin?              syn-ack
+4006/tcp  open  pxc-spvr?             syn-ack
+4045/tcp  open  lockd?                syn-ack
+4111/tcp  open  xgrid?                syn-ack
+4125/tcp  open  rww?                  syn-ack
+4126/tcp  open  ddrepl?               syn-ack
+4129/tcp  open  nuauth?               syn-ack
+4224/tcp  open  xtell?                syn-ack
+4242/tcp  open  vrml-multi-use?       syn-ack
+|_dicom-ping: ERROR: Script execution failed (use -d to debug)
+4279/tcp  open  vrml-multi-use?       syn-ack
+4321/tcp  open  rwhois?               syn-ack
+4343/tcp  open  unicall?              syn-ack
+4443/tcp  open  pharos?               syn-ack
+4444/tcp  open  krb524?               syn-ack
+| fingerprint-strings: 
+|   DNSStatusRequestTCP, DNSVersionBindReqTCP, GenericLines, GetRequest, HTTPOptions, Help, NULL, RPCCheck, RTSPRequest, SSLSessionReq, SSLv23SessionReq, TLSSessionReq, TerminalServerCookie: 
+|     Microsoft Windows XP [Version 5.1.2600]
+|     Copyright 1985-2001 Microsoft Corp.
+|_    C:WINDOWSsystem32>
+4445/tcp  open  upnotifyp?            syn-ack
+4446/tcp  open  n1-fwp?               syn-ack
+4449/tcp  open  privatewire?          syn-ack
+4550/tcp  open  gds-adppiw-db?        syn-ack
+4567/tcp  open  tram?                 syn-ack
+4662/tcp  open  edonkey?              syn-ack
+4848/tcp  open  appserv-http?         syn-ack
+4899/tcp  open  radmin                syn-ack Famatech Radmin
+4900/tcp  open  hfcs?                 syn-ack
+4998/tcp  open  maybe-veritas?        syn-ack
+5001/tcp  open  commplex-link?        syn-ack
+5002/tcp  open  rfe?                  syn-ack
+5003/tcp  open  filemaker?            syn-ack
+5004/tcp  open  avt-profile-1?        syn-ack
+5009/tcp  open  airport-admin?        syn-ack
+5030/tcp  open  surfpass?             syn-ack
+5033/tcp  open  jtnetd-server?        syn-ack
+5050/tcp  open  mmcc?                 syn-ack
+5051/tcp  open  ida-agent?            syn-ack
+5054/tcp  open  rlm-admin?            syn-ack
+5060/tcp  open  sip-proxy             syn-ack FreePBX 16.0.33 (Asterisk 18.13.0)
+|_sip-methods: OPTIONS, SUBSCRIBE, NOTIFY, PUBLISH, INVITE, ACK, BYE, CANCEL, UPDATE, PRACK, REGISTER, REFER, MESSAGE
+5080/tcp  open  onscreen?             syn-ack
+5087/tcp  open  biotic?               syn-ack
+5100/tcp  open  admd?                 syn-ack
+5101/tcp  open  admdog?               syn-ack
+5102/tcp  open  admeng?               syn-ack
+5120/tcp  open  barracuda-bbs?        syn-ack
+5190/tcp  open  aol?                  syn-ack
+5200/tcp  open  targus-getdata?       syn-ack
+5214/tcp  open  unknown               syn-ack
+5221/tcp  open  3exmp?                syn-ack
+5222/tcp  open  xmpp-client?          syn-ack
+| xmpp-info: 
+|   STARTTLS Failed
+|   info: 
+|     unknown: 
+|     auth_mechanisms: 
+|     xmpp: 
+|     features: 
+|     errors: 
+|       (timeout)
+|     capabilities: 
+|_    compression_methods: 
+5225/tcp  open  hp-server?            syn-ack
+5226/tcp  open  hp-status?            syn-ack
+5269/tcp  open  xmpp-server?          syn-ack
+| xmpp-info: 
+|   STARTTLS Failed
+|   info: 
+|     unknown: 
+|     auth_mechanisms: 
+|     xmpp: 
+|     features: 
+|     errors: 
+|       (timeout)
+|     capabilities: 
+|_    compression_methods: 
+5280/tcp  open  xmpp-bosh?            syn-ack
+5298/tcp  open  presence?             syn-ack
+5357/tcp  open  wsdapi?               syn-ack
+5405/tcp  open  pcduo?                syn-ack
+5414/tcp  open  statusd?              syn-ack
+5431/tcp  open  park-agent?           syn-ack
+5432/tcp  open  postgresql?           syn-ack
+5440/tcp  open  unknown               syn-ack
+5500/tcp  open  hotline?              syn-ack
+5510/tcp  open  secureidprop?         syn-ack
+5544/tcp  open  unknown               syn-ack
+5550/tcp  open  sdadmind?             syn-ack
+5555/tcp  open  freeciv?              syn-ack
+| fingerprint-strings: 
+|   adbConnect: 
+|     CNXN
+|_    device::http://ro.product.name =starltexx;ro.product.model=SM-G960F;ro.product.device=starlte;features=cmd,stat_v2,shell_v2
+5560/tcp  open  isqlplus?             syn-ack
+5566/tcp  open  westec-connect?       syn-ack
+5631/tcp  open  pcanywheredata?       syn-ack
+5633/tcp  open  beorl?                syn-ack
+5666/tcp  open  nrpe?                 syn-ack
+5678/tcp  open  rrac?                 syn-ack
+5679/tcp  open  activesync?           syn-ack
+5718/tcp  open  dpm?                  syn-ack
+5730/tcp  open  unieng?               syn-ack
+5800/tcp  open  vnc-http?             syn-ack
+5801/tcp  open  vnc-http-1?           syn-ack
+5802/tcp  open  vnc-http-2?           syn-ack
+5810/tcp  open  unknown               syn-ack
+5811/tcp  open  unknown               syn-ack
+5815/tcp  open  unknown               syn-ack
+5822/tcp  open  unknown               syn-ack
+5825/tcp  open  unknown               syn-ack
+5850/tcp  open  unknown               syn-ack
+5859/tcp  open  wherehoo?             syn-ack
+5862/tcp  open  unknown               syn-ack
+5877/tcp  open  unknown               syn-ack
+5900/tcp  open  vnc                   syn-ack VNC (protocol 3.7)
+| vnc-info: 
+|   Protocol version: 3.7
+|   Security types: 
+|_    VNC Authentication (2)
+5901/tcp  open  vnc-1?                syn-ack
+5902/tcp  open  vnc-2?                syn-ack
+5903/tcp  open  vnc-3?                syn-ack
+5904/tcp  open  ag-swim?              syn-ack
+5906/tcp  open  rpas-c2?              syn-ack
+5907/tcp  open  dsd?                  syn-ack
+5910/tcp  open  cm?                   syn-ack
+5911/tcp  open  cpdlc?                syn-ack
+5915/tcp  open  unknown               syn-ack
+5922/tcp  open  unknown               syn-ack
+5925/tcp  open  unknown               syn-ack
+5950/tcp  open  unknown               syn-ack
+5952/tcp  open  unknown               syn-ack
+5959/tcp  open  unknown               syn-ack
+5960/tcp  open  unknown               syn-ack
+5961/tcp  open  unknown               syn-ack
+5962/tcp  open  unknown               syn-ack
+5963/tcp  open  indy?                 syn-ack
+5985/tcp  open  wsman?                syn-ack
+5986/tcp  open  wsmans?               syn-ack
+5987/tcp  open  wbem-rmi?             syn-ack
+5988/tcp  open  wbem-http?            syn-ack
+5989/tcp  open  wbem-https?           syn-ack
+5998/tcp  open  ncd-diag?             syn-ack
+5999/tcp  open  ncd-conf?             syn-ack
+6000/tcp  open  X11?                  syn-ack
+6001/tcp  open  X11:1?                syn-ack
+6002/tcp  open  X11:2?                syn-ack
+6003/tcp  open  X11:3?                syn-ack
+6004/tcp  open  X11:4?                syn-ack
+6005/tcp  open  X11:5?                syn-ack
+6006/tcp  open  X11:6?                syn-ack
+6007/tcp  open  X11:7?                syn-ack
+6009/tcp  open  X11:9?                syn-ack
+6025/tcp  open  x11?                  syn-ack
+6059/tcp  open  X11:59?               syn-ack
+6100/tcp  open  synchronet-db?        syn-ack
+6101/tcp  open  backupexec?           syn-ack
+6106/tcp  open  isdninfo?             syn-ack
+6112/tcp  open  dtspc?                syn-ack
+6123/tcp  open  backup-express?       syn-ack
+6129/tcp  open  unknown               syn-ack
+6156/tcp  open  unknown               syn-ack
+6346/tcp  open  gnutella?             syn-ack
+6389/tcp  open  clariion-evr01?       syn-ack
+6502/tcp  open  netop-rc?             syn-ack
+6510/tcp  open  mcer-port?            syn-ack
+6543/tcp  open  mythtv?               syn-ack
+6547/tcp  open  powerchuteplus?       syn-ack
+6565/tcp  open  unknown               syn-ack
+6566/tcp  open  sane-port?            syn-ack
+6567/tcp  open  esp?                  syn-ack
+6580/tcp  open  parsec-master?        syn-ack
+6646/tcp  open  unknown               syn-ack
+6666/tcp  open  irc?                  syn-ack
+6667/tcp  open  irc?                  syn-ack
+6668/tcp  open  irc?                  syn-ack
+6669/tcp  open  irc?                  syn-ack
+6689/tcp  open  tsa?                  syn-ack
+6692/tcp  open  unknown               syn-ack
+6699/tcp  open  napster?              syn-ack
+6779/tcp  open  unknown               syn-ack
+6788/tcp  open  smc-http?             syn-ack
+6789/tcp  open  ibm-db2-admin?        syn-ack
+6792/tcp  open  unknown               syn-ack
+6839/tcp  open  unknown               syn-ack
+6881/tcp  open  bittorrent-tracker?   syn-ack
+6901/tcp  open  jetstream?            syn-ack
+6969/tcp  open  acmsoda?              syn-ack
+7000/tcp  open  afs3-fileserver?      syn-ack
+7001/tcp  open  afs3-callback?        syn-ack
+7002/tcp  open  afs3-prserver?        syn-ack
+7004/tcp  open  afs3-kaserver?        syn-ack
+7007/tcp  open  afs3-bos?             syn-ack
+7019/tcp  open  doceri-ctl?           syn-ack
+7025/tcp  open  vmsvc-2?              syn-ack
+7070/tcp  open  realserver?           syn-ack
+7100/tcp  open  font-service?         syn-ack
+7103/tcp  open  unknown               syn-ack
+7106/tcp  open  unknown               syn-ack
+7200/tcp  open  fodms?                syn-ack
+7201/tcp  open  dlip?                 syn-ack
+7402/tcp  open  rtps-dd-mt?           syn-ack
+7435/tcp  open  unknown               syn-ack
+7443/tcp  open  oracleas-https?       syn-ack
+7496/tcp  open  unknown               syn-ack
+7512/tcp  open  unknown               syn-ack
+7625/tcp  open  unknown               syn-ack
+7627/tcp  open  soap-http?            syn-ack
+7676/tcp  open  imqbrokerd?           syn-ack
+7741/tcp  open  scriptview?           syn-ack
+7777/tcp  open  cbt?                  syn-ack
+7778/tcp  open  interwise?            syn-ack
+7800/tcp  open  asr?                  syn-ack
+7911/tcp  open  unknown               syn-ack
+7920/tcp  open  unknown               syn-ack
+7921/tcp  open  unknown               syn-ack
+7937/tcp  open  nsrexecd?             syn-ack
+7938/tcp  open  lgtomapper?           syn-ack
+7999/tcp  open  irdmi2?               syn-ack
+8000/tcp  open  http-alt?             syn-ack
+8001/tcp  open  vcom-tunnel?          syn-ack
+8002/tcp  open  teradataordbms?       syn-ack
+8007/tcp  open  ajp12?                syn-ack
+8008/tcp  open  http?                 syn-ack
+8009/tcp  open  ajp13?                syn-ack
+|_ajp-methods: Failed to get a valid response for the OPTION request
+| fingerprint-strings: 
+|   GetRequest, NULL: 
+|     text/html;charset=utf-8
+|     <!doctype html><html lang="en"><head><title>HTTP Status 404 
+|     Found</title><style type="text/css">body {font-family:Tahoma,Arial,sans-serif;} h1, h2, h3, b {color:white;background-color:#525D76;} h1 {font-size:22px;} h2 {font-size:16px;} h3 {font-size:14px;} p {font-size:12px;} a {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style></head><body><h1>HTTP Status 404 
+|_    Found</h1><hr class="line" /><p><b>Type</b> Status Report</p><p><b>Message</b> Not found</p><p><b>Description</b> The origin server did not find a current representation for the target resource or is not willing to disclose that one exists.</p><hr class="line" /><h3>Apache Tomcat/9.0.30</h3></body></html>
+8010/tcp  open  xmpp?                 syn-ack
+8011/tcp  open  unknown               syn-ack
+8021/tcp  open  ftp-proxy?            syn-ack
+8022/tcp  open  oa-system?            syn-ack
+8031/tcp  open  unknown               syn-ack
+8042/tcp  open  fs-agent?             syn-ack
+8045/tcp  open  unknown               syn-ack
+8080/tcp  open  http                  syn-ack Apache httpd 2.2.22 ((Ubuntu))
+|_http-title: Wordpress | Here the subtitle
+|_http-generator: WordPress 2.8
+| http-methods: 
+|_  Supported Methods: OPTIONS HEAD GET POST
+|_http-server-header: Werkzeug/3.0.6 Python/3.12.11
+8081/tcp  open  blackice-icecap?      syn-ack
+|_mcafee-epo-agent: ePO Agent not found
+8083/tcp  open  us-srv?               syn-ack
+8084/tcp  open  websnp?               syn-ack
+8085/tcp  open  unknown               syn-ack
+8086/tcp  open  d-s-n?                syn-ack
+8087/tcp  open  simplifymedia?        syn-ack
+8088/tcp  open  radan-http?           syn-ack
+8089/tcp  open  unknown               syn-ack
+8090/tcp  open  opsmessaging?         syn-ack
+8093/tcp  open  unknown               syn-ack
+8099/tcp  open  unknown               syn-ack
+8100/tcp  open  xprint-server?        syn-ack
+8180/tcp  open  unknown               syn-ack
+8181/tcp  open  intermapper?          syn-ack
+8192/tcp  open  sophos?               syn-ack
+8193/tcp  open  sophos?               syn-ack
+8194/tcp  open  sophos?               syn-ack
+8200/tcp  open  trivnet1?             syn-ack
+8222/tcp  open  unknown               syn-ack
+8254/tcp  open  unknown               syn-ack
+8290/tcp  open  unknown               syn-ack
+8291/tcp  open  winbox?               syn-ack
+8292/tcp  open  blp3?                 syn-ack
+8300/tcp  open  tmi?                  syn-ack
+8333/tcp  open  bitcoin?              syn-ack
+8383/tcp  open  m2mservices?          syn-ack
+8400/tcp  open  cvd?                  syn-ack
+8402/tcp  open  abarsd?               syn-ack
+8443/tcp  open  ssl/https-alt?        syn-ack
+| ssl-cert: Subject: commonName=example.com/organizationName=My Company/stateOrProvinceName=CA/countryName=US/localityName=San Francisco
+| Subject Alternative Name: DNS:localhost
+| Issuer: commonName=example.com/organizationName=My Company/stateOrProvinceName=CA/countryName=US/localityName=San Francisco
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-03-18T04:01:30
+| Not valid after:  2027-03-18T04:01:30
+| MD5:     a1c2 f211 1b49 8288 3027 ca2f 65e7 7793
+| SHA-1:   d006 3fb6 4910 d0e6 d3a4 ac15 217a a64e 7214 e142
+| SHA-256: 60fa dd46 297c e97d bbc2 ee11 ed55 8346 ce40 8439 38bb 4380 72e0 089d d154 b83b
+| -----BEGIN CERTIFICATE-----
+| MIIDYDCCAkigAwIBAgIUexhr3R/ZZoNP5Jx1ThZ3PWfL5T0wDQYJKoZIhvcNAQEL
+| BQAwXTELMAkGA1UEBhMCVVMxCzAJBgNVBAgMAkNBMRYwFAYDVQQHDA1TYW4gRnJh
+| bmNpc2NvMRMwEQYDVQQKDApNeSBDb21wYW55MRQwEgYDVQQDDAtleGFtcGxlLmNv
+| bTAeFw0yNjAzMTgwNDAxMzBaFw0yNzAzMTgwNDAxMzBaMF0xCzAJBgNVBAYTAlVT
+| MQswCQYDVQQIDAJDQTEWMBQGA1UEBwwNU2FuIEZyYW5jaXNjbzETMBEGA1UECgwK
+| TXkgQ29tcGFueTEUMBIGA1UEAwwLZXhhbXBsZS5jb20wggEiMA0GCSqGSIb3DQEB
+| AQUAA4IBDwAwggEKAoIBAQDb4oBdihZn4EZBfr2Lzt/YiZLKIjTbVuuIIkjIsiNV
+| 5MZj4AU9cCpne3VxxcjNAYEMlxk8wfIJxXM8SnUstUFHZXjC+13WkniDBTTvCYIx
+| 4nE9JlsbN5VF6RWp7CDyP+ipFDF0K9Xd6dyxpSZzrPxR5ppm1FEXDNP2qciuQdzr
+| ZImEA9j6C4F+ANFGQN4tzQvrxLtJUCxQv0lCK+hBiWxrws8Af2x2r/ZXEwnFTnp0
+| eU3n1+nQxvnQbomEedl+9jZgjFuJYZFbWz3JUx4SMmwxW1L9V7ckUNo6m05yC5gC
+| BNIp9u2USxGOotlkZaNvekv+wca8SmD2iIPhTMOO7b79AgMBAAGjGDAWMBQGA1Ud
+| EQQNMAuCCWxvY2FsaG9zdDANBgkqhkiG9w0BAQsFAAOCAQEAw5YiLnSRAiEcnEK9
+| uikVeND5h8oLaB8SU3/0a5YEEnweM5ybTpxLt8eFmIHspXxifTEso3DcfQo7RQxS
+| mXi073qViFxCzg/tmMUnwFhvpLZmUIMEmgJEObXADpD844uhUWieLzAjrm3JpHGf
+| 0C7pwTbIP1OY5ojODX/SxGaXoDRTOAzgG3iTHvvBYsXcEalsgpsvdjvVMy4S8KFm
+| KLteRtcM5O9/m00kCM+7RkjrnuXjRyPhMs0w5mEgs7E//T1oApkiNy+iiI9nJmXM
+| guVsC1pgnxHJfSD6lwerKGBLqIC048fHab+L07BAAxftSKVVeVSB7H5toPRvtOLO
+| hb7BBw==
+|_-----END CERTIFICATE-----
+|_ssl-date: TLS randomness does not represent time
+8500/tcp  open  fmtp?                 syn-ack
+8600/tcp  open  asterix?              syn-ack
+8649/tcp  open  unknown               syn-ack
+8651/tcp  open  unknown               syn-ack
+8652/tcp  open  unknown               syn-ack
+8654/tcp  open  unknown               syn-ack
+8701/tcp  open  unknown               syn-ack
+8800/tcp  open  sunwebadmin?          syn-ack
+8873/tcp  open  dxspider?             syn-ack
+8888/tcp  open  sun-answerbook?       syn-ack
+8899/tcp  open  ospf-lite?            syn-ack
+8994/tcp  open  unknown               syn-ack
+9000/tcp  open  cslistener?           syn-ack
+9001/tcp  open  tor-orport?           syn-ack
+9002/tcp  open  dynamid?              syn-ack
+9003/tcp  open  unknown               syn-ack
+9009/tcp  open  pichat?               syn-ack
+9010/tcp  open  sdr?                  syn-ack
+9011/tcp  open  d-star?               syn-ack
+9040/tcp  open  tor-trans?            syn-ack
+9050/tcp  open  tor-socks?            syn-ack
+9071/tcp  open  unknown               syn-ack
+9080/tcp  open  glrpc?                syn-ack
+9081/tcp  open  cisco-aqos?           syn-ack
+9090/tcp  open  zeus-admin?           syn-ack
+9091/tcp  open  xmltec-xmlmail?       syn-ack
+9099/tcp  open  unknown               syn-ack
+9100/tcp  open  jetdirect?            syn-ack
+9101/tcp  open  jetdirect?            syn-ack
+9102/tcp  open  jetdirect?            syn-ack
+9103/tcp  open  jetdirect?            syn-ack
+9110/tcp  open  unknown               syn-ack
+9111/tcp  open  DragonIDSConsole?     syn-ack
+9200/tcp  open  http                  syn-ack Apache httpd
+|_http-trane-info: Problem with XML parsing of /evox/about
+|_http-favicon: Unknown favicon MD5: D41D8CD98F00B204E9800998ECF8427E
+|_http-title: Site doesn't have a title (application/json; charset=UTF-8).
+|_http-server-header: Apache
+| http-methods: 
+|_  Supported Methods: GET HEAD POST
+9207/tcp  open  wap-vcal-s?           syn-ack
+9220/tcp  open  unknown               syn-ack
+9290/tcp  open  unknown               syn-ack
+9415/tcp  open  unknown               syn-ack
+9418/tcp  open  git?                  syn-ack
+9485/tcp  open  unknown               syn-ack
+9500/tcp  open  ismserver?            syn-ack
+9502/tcp  open  unknown               syn-ack
+9503/tcp  open  unknown               syn-ack
+9535/tcp  open  man?                  syn-ack
+9575/tcp  open  unknown               syn-ack
+9593/tcp  open  cba8?                 syn-ack
+9594/tcp  open  msgsys?               syn-ack
+9595/tcp  open  pds?                  syn-ack
+9618/tcp  open  condor?               syn-ack
+9666/tcp  open  zoomcp?               syn-ack
+9876/tcp  open  sd?                   syn-ack
+9877/tcp  open  x510?                 syn-ack
+9878/tcp  open  kca-service?          syn-ack
+9898/tcp  open  monkeycom?            syn-ack
+9900/tcp  open  iua?                  syn-ack
+9917/tcp  open  unknown               syn-ack
+9929/tcp  open  nping-echo?           syn-ack
+9943/tcp  open  unknown               syn-ack
+9944/tcp  open  unknown               syn-ack
+9968/tcp  open  unknown               syn-ack
+9998/tcp  open  distinct32?           syn-ack
+|_uptime-agent-info: 
+9999/tcp  open  abyss?                syn-ack
+10000/tcp open  snet-sensor-mgmt?     syn-ack
+10001/tcp open  scp-config?           syn-ack
+10002/tcp open  documentum?           syn-ack
+10003/tcp open  documentum_s?         syn-ack
+10004/tcp open  emcrmirccd?           syn-ack
+10009/tcp open  swdtp-sv?             syn-ack
+10010/tcp open  rxapi?                syn-ack
+10012/tcp open  unknown               syn-ack
+10024/tcp open  unknown               syn-ack
+10025/tcp open  unknown               syn-ack
+10082/tcp open  amandaidx?            syn-ack
+10180/tcp open  unknown               syn-ack
+10215/tcp open  unknown               syn-ack
+10243/tcp open  unknown               syn-ack
+10566/tcp open  unknown               syn-ack
+10616/tcp open  unknown               syn-ack
+10617/tcp open  unknown               syn-ack
+10621/tcp open  unknown               syn-ack
+10626/tcp open  unknown               syn-ack
+10628/tcp open  unknown               syn-ack
+10629/tcp open  unknown               syn-ack
+10778/tcp open  unknown               syn-ack
+11110/tcp open  sgi-soap?             syn-ack
+11111/tcp open  vce?                  syn-ack
+11967/tcp open  sysinfo-sp?           syn-ack
+12000/tcp open  cce4x?                syn-ack
+12174/tcp open  unknown               syn-ack
+12265/tcp open  unknown               syn-ack
+12345/tcp open  netbus?               syn-ack
+13456/tcp open  unknown               syn-ack
+13722/tcp open  netbackup?            syn-ack
+13782/tcp open  netbackup?            syn-ack
+13783/tcp open  netbackup?            syn-ack
+14000/tcp open  scotty-ft?            syn-ack
+14238/tcp open  unknown               syn-ack
+14441/tcp open  unknown               syn-ack
+14442/tcp open  unknown               syn-ack
+15000/tcp open  hydap?                syn-ack
+15002/tcp open  onep-tls?             syn-ack
+15003/tcp open  unknown               syn-ack
+15004/tcp open  unknown               syn-ack
+15660/tcp open  bex-xr?               syn-ack
+15742/tcp open  unknown               syn-ack
+16000/tcp open  fmsas?                syn-ack
+16001/tcp open  fmsascon?             syn-ack
+16012/tcp open  unknown               syn-ack
+16016/tcp open  unknown               syn-ack
+16018/tcp open  unknown               syn-ack
+16080/tcp open  osxwebadmin?          syn-ack
+16113/tcp open  unknown               syn-ack
+16992/tcp open  amt-soap-http?        syn-ack
+16993/tcp open  amt-soap-https?       syn-ack
+17877/tcp open  unknown               syn-ack
+17988/tcp open  unknown               syn-ack
+18040/tcp open  unknown               syn-ack
+18101/tcp open  unknown               syn-ack
+18988/tcp open  unknown               syn-ack
+19101/tcp open  unknown               syn-ack
+19283/tcp open  keysrvr?              syn-ack
+19315/tcp open  keyshadow?            syn-ack
+19350/tcp open  unknown               syn-ack
+19780/tcp open  unknown               syn-ack
+19801/tcp open  unknown               syn-ack
+19842/tcp open  unknown               syn-ack
+20000/tcp open  dnp?                  syn-ack
+20005/tcp open  btx?                  syn-ack
+20031/tcp open  unknown               syn-ack
+20221/tcp open  unknown               syn-ack
+20222/tcp open  ipulse-ics?           syn-ack
+20828/tcp open  unknown               syn-ack
+21571/tcp open  unknown               syn-ack
+22939/tcp open  unknown               syn-ack
+23502/tcp open  unknown               syn-ack
+24444/tcp open  unknown               syn-ack
+24800/tcp open  unknown               syn-ack
+25734/tcp open  unknown               syn-ack
+25735/tcp open  unknown               syn-ack
+26214/tcp open  unknown               syn-ack
+27000/tcp open  flexlm0?              syn-ack
+27352/tcp open  unknown               syn-ack
+27353/tcp open  unknown               syn-ack
+27355/tcp open  unknown               syn-ack
+27356/tcp open  unknown               syn-ack
+27715/tcp open  unknown               syn-ack
+28201/tcp open  unknown               syn-ack
+30000/tcp open  ndmps?                syn-ack
+30718/tcp open  unknown               syn-ack
+30951/tcp open  unknown               syn-ack
+31038/tcp open  unknown               syn-ack
+31337/tcp open  Elite?                syn-ack
+32768/tcp open  filenet-tms?          syn-ack
+32769/tcp open  filenet-rpc?          syn-ack
+32770/tcp open  sometimes-rpc3?       syn-ack
+32771/tcp open  sometimes-rpc5?       syn-ack
+32772/tcp open  sometimes-rpc7?       syn-ack
+32773/tcp open  sometimes-rpc9?       syn-ack
+32774/tcp open  sometimes-rpc11?      syn-ack
+32775/tcp open  sometimes-rpc13?      syn-ack
+32776/tcp open  sometimes-rpc15?      syn-ack
+32777/tcp open  sometimes-rpc17?      syn-ack
+32778/tcp open  sometimes-rpc19?      syn-ack
+32779/tcp open  sometimes-rpc21?      syn-ack
+32780/tcp open  sometimes-rpc23?      syn-ack
+32781/tcp open  unknown               syn-ack
+32782/tcp open  unknown               syn-ack
+32783/tcp open  unknown               syn-ack
+32784/tcp open  unknown               syn-ack
+32785/tcp open  unknown               syn-ack
+33354/tcp open  unknown               syn-ack
+33899/tcp open  unknown               syn-ack
+34571/tcp open  unknown               syn-ack
+34572/tcp open  unknown               syn-ack
+34573/tcp open  unknown               syn-ack
+35500/tcp open  unknown               syn-ack
+38292/tcp open  landesk-cba?          syn-ack
+40193/tcp open  unknown               syn-ack
+40911/tcp open  unknown               syn-ack
+41511/tcp open  unknown               syn-ack
+42510/tcp open  caerpc?               syn-ack
+44176/tcp open  unknown               syn-ack
+44442/tcp open  coldfusion-auth?      syn-ack
+44443/tcp open  coldfusion-auth?      syn-ack
+44501/tcp open  unknown               syn-ack
+45100/tcp open  unknown               syn-ack
+48080/tcp open  unknown               syn-ack
+49152/tcp open  unknown               syn-ack
+49153/tcp open  unknown               syn-ack
+49154/tcp open  unknown               syn-ack
+49155/tcp open  unknown               syn-ack
+49156/tcp open  unknown               syn-ack
+49157/tcp open  unknown               syn-ack
+49158/tcp open  unknown               syn-ack
+49159/tcp open  unknown               syn-ack
+49160/tcp open  unknown               syn-ack
+49161/tcp open  unknown               syn-ack
+49163/tcp open  unknown               syn-ack
+49165/tcp open  unknown               syn-ack
+49167/tcp open  unknown               syn-ack
+49175/tcp open  unknown               syn-ack
+49176/tcp open  unknown               syn-ack
+49400/tcp open  compaqdiag?           syn-ack
+49999/tcp open  unknown               syn-ack
+50000/tcp open  ibm-db2?              syn-ack
+50001/tcp open  unknown               syn-ack
+50002/tcp open  iiimsf?               syn-ack
+50003/tcp open  unknown               syn-ack
+50006/tcp open  unknown               syn-ack
+50300/tcp open  unknown               syn-ack
+50389/tcp open  unknown               syn-ack
+50500/tcp open  unknown               syn-ack
+50636/tcp open  unknown               syn-ack
+50800/tcp open  unknown               syn-ack
+51103/tcp open  unknown               syn-ack
+51493/tcp open  unknown               syn-ack
+52673/tcp open  unknown               syn-ack
+52822/tcp open  unknown               syn-ack
+52848/tcp open  unknown               syn-ack
+52869/tcp open  unknown               syn-ack
+54045/tcp open  unknown               syn-ack
+54328/tcp open  unknown               syn-ack
+55055/tcp open  unknown               syn-ack
+55056/tcp open  unknown               syn-ack
+55555/tcp open  unknown               syn-ack
+55600/tcp open  unknown               syn-ack
+56737/tcp open  unknown               syn-ack
+56738/tcp open  unknown               syn-ack
+57294/tcp open  unknown               syn-ack
+57797/tcp open  unknown               syn-ack
+58080/tcp open  unknown               syn-ack
+60020/tcp open  unknown               syn-ack
+60443/tcp open  unknown               syn-ack
+61532/tcp open  unknown               syn-ack
+61900/tcp open  unknown               syn-ack
+62078/tcp open  iphone-sync?          syn-ack
+63331/tcp open  unknown               syn-ack
+64623/tcp open  unknown               syn-ack
+64680/tcp open  unknown               syn-ack
+65000/tcp open  unknown               syn-ack
+65129/tcp open  unknown               syn-ack
+65389/tcp open  unknown               syn-ack
+9 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port23-TCP:V=7.98%I=7%D=3/18%Time=69BA7FFA%P=x86_64-pc-linux-gnu%r(NULL
+SF:,7,"login:\x20")%r(GenericLines,2C,"login:\x20\xff\xfb\x01Password:\x20
+SF:\nLogin\x20incorrect\nlogin:\x20")%r(tn3270,16,"login:\x20\xff\xfe\x18\
+SF:xff\xfe\x19\xff\xfc\x19\xff\xfe\0\xff\xfc\0")%r(GetRequest,15A,"login:\
+SF:x20\xff\xfb\x01Password:\x20\n\xff\xfb\x03\r\nThe\x20programs\x20includ
+SF:ed\x20with\x20the\x20Debian\x20GNU/Linux\x20system\x20are\x20free\x20so
+SF:ftware;\r\nthe\x20exact\x20distribution\x20terms\x20for\x20each\x20prog
+SF:ram\x20are\x20described\x20in\x20the\r\nindividual\x20files\x20in\x20/u
+SF:sr/share/doc/\*/copyright\.\r\n\r\nDebian\x20GNU/Linux\x20comes\x20with
+SF:\x20ABSOLUTELY\x20NO\x20WARRANTY,\x20to\x20the\x20extent\r\npermitted\x
+SF:20by\x20applicable\x20law\.\r\n\x1b\[4hGET\x20/\x20HTTP/1\.0@ubuntu:~\$
+SF:\x20")%r(HTTPOptions,2C,"login:\x20\xff\xfb\x01Password:\x20\nLogin\x20
+SF:incorrect\nlogin:\x20")%r(RTSPRequest,2C,"login:\x20\xff\xfb\x01Passwor
+SF:d:\x20\nLogin\x20incorrect\nlogin:\x20")%r(RPCCheck,7,"login:\x20")%r(D
+SF:NSVersionBindReqTCP,7,"login:\x20")%r(DNSStatusRequestTCP,7,"login:\x20
+SF:")%r(Help,14,"login:\x20\xff\xfb\x01Password:\x20")%r(SSLSessionReq,14,
+SF:"login:\x20\xff\xfb\x01Password:\x20")%r(TerminalServerCookie,14,"login
+SF::\x20\xff\xfb\x01Password:\x20")%r(Kerberos,14,"login:\x20\xff\xfb\x01P
+SF:assword:\x20")%r(X11Probe,7,"login:\x20")%r(FourOhFourRequest,2C,"login
+SF::\x20\xff\xfb\x01Password:\x20\nLogin\x20incorrect\nlogin:\x20")%r(LPDS
+SF:tring,14,"login:\x20\xff\xfb\x01Password:\x20")%r(LDAPSearchReq,2C,"log
+SF:in:\x20\xff\xfb\x01Password:\x20\nLogin\x20incorrect\nlogin:\x20")%r(LD
+SF:APBindReq,7,"login:\x20")%r(SIPOptions,BE,"login:\x20\xff\xfb\x01Passwo
+SF:rd:\x20\nLogin\x20incorrect\nlogin:\x20Password:\x20\nLogin\x20incorrec
+SF:t\nlogin:\x20Password:\x20\nLogin\x20incorrect\nlogin:\x20Password:\x20
+SF:\nLogin\x20incorrect\nlogin:\x20Password:\x20\nLogin\x20incorrect\nlogi
+SF:n:\x20Password:\x20")%r(LANDesk-RC,7,"login:\x20")%r(TerminalServer,7,"
+SF:login:\x20")%r(NotesRPC,7,"login:\x20")%r(JavaRMI,7,"login:\x20")%r(WMS
+SF:Request,7,"login:\x20")%r(afp,7,"login:\x20")%r(giop,7,"login:\x20");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port110-TCP:V=7.98%I=7%D=3/18%Time=69BA7FFA%P=x86_64-pc-linux-gnu%r(NUL
+SF:L,16,"\+OK\x20POP3\x20server\x20ready\n")%r(GenericLines,40,"\+OK\x20PO
+SF:P3\x20server\x20ready\n-ERR\x20Unknown\x20command\n-ERR\x20Unknown\x20c
+SF:ommand\n")%r(GetRequest,40,"\+OK\x20POP3\x20server\x20ready\n-ERR\x20Un
+SF:known\x20command\n-ERR\x20Unknown\x20command\n")%r(HTTPOptions,40,"\+OK
+SF:\x20POP3\x20server\x20ready\n-ERR\x20Unknown\x20command\n-ERR\x20Unknow
+SF:n\x20command\n")%r(RTSPRequest,40,"\+OK\x20POP3\x20server\x20ready\n-ER
+SF:R\x20Unknown\x20command\n-ERR\x20Unknown\x20command\n")%r(RPCCheck,16,"
+SF:\+OK\x20POP3\x20server\x20ready\n")%r(DNSVersionBindReqTCP,16,"\+OK\x20
+SF:POP3\x20server\x20ready\n")%r(DNSStatusRequestTCP,16,"\+OK\x20POP3\x20s
+SF:erver\x20ready\n")%r(Help,2B,"\+OK\x20POP3\x20server\x20ready\n-ERR\x20
+SF:Unknown\x20command\n")%r(SSLSessionReq,16,"\+OK\x20POP3\x20server\x20re
+SF:ady\n")%r(TerminalServerCookie,16,"\+OK\x20POP3\x20server\x20ready\n")%
+SF:r(TLSSessionReq,16,"\+OK\x20POP3\x20server\x20ready\n")%r(Kerberos,16,"
+SF:\+OK\x20POP3\x20server\x20ready\n")%r(SMBProgNeg,16,"\+OK\x20POP3\x20se
+SF:rver\x20ready\n")%r(X11Probe,16,"\+OK\x20POP3\x20server\x20ready\n")%r(
+SF:FourOhFourRequest,40,"\+OK\x20POP3\x20server\x20ready\n-ERR\x20Unknown\
+SF:x20command\n-ERR\x20Unknown\x20command\n")%r(LPDString,2B,"\+OK\x20POP3
+SF:\x20server\x20ready\n-ERR\x20Unknown\x20command\n")%r(LDAPSearchReq,16,
+SF:"\+OK\x20POP3\x20server\x20ready\n")%r(LDAPBindReq,16,"\+OK\x20POP3\x20
+SF:server\x20ready\n")%r(SIPOptions,FD,"\+OK\x20POP3\x20server\x20ready\n-
+SF:ERR\x20Unknown\x20command\n-ERR\x20Unknown\x20command\n-ERR\x20Unknown\
+SF:x20command\n-ERR\x20Unknown\x20command\n-ERR\x20Unknown\x20command\n-ER
+SF:R\x20Unknown\x20command\n-ERR\x20Unknown\x20command\n-ERR\x20Unknown\x2
+SF:0command\n-ERR\x20Unknown\x20command\n-ERR\x20Unknown\x20command\n-ERR\
+SF:x20Unknown\x20command\n")%r(LANDesk-RC,16,"\+OK\x20POP3\x20server\x20re
+SF:ady\n")%r(TerminalServer,16,"\+OK\x20POP3\x20server\x20ready\n")%r(NCP,
+SF:16,"\+OK\x20POP3\x20server\x20ready\n")%r(NotesRPC,16,"\+OK\x20POP3\x20
+SF:server\x20ready\n")%r(JavaRMI,16,"\+OK\x20POP3\x20server\x20ready\n")%r
+SF:(WMSRequest,16,"\+OK\x20POP3\x20server\x20ready\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port143-TCP:V=7.98%I=7%D=3/18%Time=69BA7FFA%P=x86_64-pc-linux-gnu%r(NUL
+SF:L,1D,"\*\x20OK\x20IMAP4rev1\x20Server\x20Ready\r\n")%r(GetRequest,4D,"\
+SF:*\x20OK\x20IMAP4rev1\x20Server\x20Ready\r\nGET\x20BAD\x20invalid\x20com
+SF:mand\r\n\*\x20BAD\x20invalid\x20command\r\n")%r(GenericLines,4B,"\*\x20
+SF:OK\x20IMAP4rev1\x20Server\x20Ready\r\n\*\x20BAD\x20invalid\x20command\r
+SF:\n\*\x20BAD\x20invalid\x20command\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.98%T=SSL%I=7%D=3/18%Time=69BA8000%P=x86_64-pc-linux-gnu
+SF:%r(GetRequest,4B,"HTTP/1\.0\x20200\x20OK\r\nDate:\x20Wed,\x2018\x20Mar\
+SF:x202026\x2010:35:44\x20GMT\r\nContent-Length:\x200\r\n\r\n")%r(HTTPOpti
+SF:ons,4B,"HTTP/1\.0\x20200\x20OK\r\nDate:\x20Wed,\x2018\x20Mar\x202026\x2
+SF:010:35:44\x20GMT\r\nContent-Length:\x200\r\n\r\n")%r(FourOhFourRequest,
+SF:4B,"HTTP/1\.0\x20200\x20OK\r\nDate:\x20Wed,\x2018\x20Mar\x202026\x2010:
+SF:35:44\x20GMT\r\nContent-Length:\x200\r\n\r\n")%r(GenericLines,67,"HTTP/
+SF:1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x20charse
+SF:t=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Request")%r(RTSPRe
+SF:quest,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/p
+SF:lain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Req
+SF:uest")%r(Help,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x
+SF:20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Ba
+SF:d\x20Request")%r(SSLSessionReq,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r
+SF:\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close
+SF:\r\n\r\n400\x20Bad\x20Request")%r(LPDString,67,"HTTP/1\.1\x20400\x20Bad
+SF:\x20Request\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnect
+SF:ion:\x20close\r\n\r\n400\x20Bad\x20Request")%r(SIPOptions,67,"HTTP/1\.1
+SF:\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x20charset=ut
+SF:f-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Request")%r(Socks5,67,
+SF:"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x20
+SF:charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Request")%r(
+SF:OfficeScan,A3,"HTTP/1\.1\x20400\x20Bad\x20Request:\x20missing\x20requir
+SF:ed\x20Host\x20header\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r
+SF:\nConnection:\x20close\r\n\r\n400\x20Bad\x20Request:\x20missing\x20requ
+SF:ired\x20Host\x20header");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port1024-TCP:V=7.98%I=7%D=3/18%Time=69BA7FF5%P=x86_64-pc-linux-gnu%r(NU
+SF:LL,1,"\n")%r(GenericLines,1,"\n")%r(GetRequest,1,"\n")%r(HTTPOptions,1,
+SF:"\n")%r(RTSPRequest,1,"\n")%r(RPCCheck,1,"\n")%r(DNSVersionBindReqTCP,1
+SF:,"\n")%r(DNSStatusRequestTCP,1,"\n")%r(Help,1,"\n")%r(SSLSessionReq,1,"
+SF:\n")%r(TerminalServerCookie,1,"\n")%r(TLSSessionReq,1,"\n")%r(Kerberos,
+SF:1,"\n")%r(SMBProgNeg,1,"\n")%r(X11Probe,1,"\n")%r(FourOhFourRequest,1,"
+SF:\n")%r(LPDString,1,"\n")%r(LDAPSearchReq,1,"\n")%r(LDAPBindReq,1,"\n")%
+SF:r(SIPOptions,1,"\n")%r(LANDesk-RC,1,"\n")%r(TerminalServer,1,"\n")%r(NC
+SF:P,1,"\n")%r(NotesRPC,1,"\n")%r(JavaRMI,1,"\n")%r(WMSRequest,1,"\n")%r(o
+SF:racle-tns,1,"\n")%r(ms-sql-s,1,"\n")%r(afp,1,"\n")%r(giop,1,"\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port1026-TCP:V=7.98%I=7%D=3/18%Time=69BA7FF5%P=x86_64-pc-linux-gnu%r(NU
+SF:LL,1,"\n")%r(GetRequest,1,"\n")%r(GenericLines,1,"\n")%r(HTTPOptions,1,
+SF:"\n")%r(RTSPRequest,1,"\n")%r(RPCCheck,1,"\n")%r(DNSVersionBindReqTCP,1
+SF:,"\n")%r(DNSStatusRequestTCP,1,"\n")%r(Help,1,"\n")%r(SSLSessionReq,1,"
+SF:\n")%r(TerminalServerCookie,1,"\n")%r(TLSSessionReq,1,"\n")%r(Kerberos,
+SF:1,"\n")%r(SMBProgNeg,1,"\n")%r(X11Probe,1,"\n")%r(FourOhFourRequest,1,"
+SF:\n")%r(LPDString,1,"\n")%r(LDAPSearchReq,1,"\n")%r(LDAPBindReq,1,"\n")%
+SF:r(SIPOptions,1,"\n")%r(LANDesk-RC,1,"\n")%r(TerminalServer,1,"\n")%r(NC
+SF:P,1,"\n")%r(NotesRPC,1,"\n")%r(JavaRMI,1,"\n")%r(WMSRequest,1,"\n")%r(o
+SF:racle-tns,1,"\n")%r(ms-sql-s,1,"\n")%r(afp,1,"\n")%r(giop,1,"\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port1027-TCP:V=7.98%I=7%D=3/18%Time=69BA7FF5%P=x86_64-pc-linux-gnu%r(NU
+SF:LL,1,"\n")%r(SMBProgNeg,1,"\n")%r(GenericLines,1,"\n")%r(GetRequest,1,"
+SF:\n")%r(HTTPOptions,1,"\n")%r(RTSPRequest,1,"\n")%r(RPCCheck,1,"\n")%r(D
+SF:NSVersionBindReqTCP,1,"\n")%r(DNSStatusRequestTCP,1,"\n")%r(Help,1,"\n"
+SF:)%r(SSLSessionReq,1,"\n")%r(TerminalServerCookie,1,"\n")%r(TLSSessionRe
+SF:q,1,"\n")%r(Kerberos,1,"\n")%r(X11Probe,1,"\n")%r(FourOhFourRequest,1,"
+SF:\n")%r(LPDString,1,"\n")%r(LDAPSearchReq,1,"\n")%r(LDAPBindReq,1,"\n")%
+SF:r(SIPOptions,1,"\n")%r(LANDesk-RC,1,"\n")%r(TerminalServer,1,"\n")%r(NC
+SF:P,1,"\n")%r(NotesRPC,1,"\n")%r(JavaRMI,1,"\n")%r(WMSRequest,1,"\n")%r(o
+SF:racle-tns,1,"\n")%r(ms-sql-s,1,"\n")%r(afp,1,"\n")%r(giop,1,"\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port1028-TCP:V=7.98%I=7%D=3/18%Time=69BA7FF5%P=x86_64-pc-linux-gnu%r(NU
+SF:LL,1,"\n")%r(TerminalServer,1,"\n")%r(GenericLines,1,"\n")%r(GetRequest
+SF:,1,"\n")%r(HTTPOptions,1,"\n")%r(RTSPRequest,1,"\n")%r(RPCCheck,1,"\n")
+SF:%r(DNSVersionBindReqTCP,1,"\n")%r(DNSStatusRequestTCP,1,"\n")%r(Help,1,
+SF:"\n")%r(SSLSessionReq,1,"\n")%r(TerminalServerCookie,1,"\n")%r(TLSSessi
+SF:onReq,1,"\n")%r(Kerberos,1,"\n")%r(SMBProgNeg,1,"\n")%r(X11Probe,1,"\n"
+SF:)%r(FourOhFourRequest,1,"\n")%r(LPDString,1,"\n")%r(LDAPSearchReq,1,"\n
+SF:")%r(LDAPBindReq,1,"\n")%r(SIPOptions,1,"\n")%r(LANDesk-RC,1,"\n")%r(NC
+SF:P,1,"\n")%r(NotesRPC,1,"\n")%r(JavaRMI,1,"\n")%r(WMSRequest,1,"\n")%r(o
+SF:racle-tns,1,"\n")%r(ms-sql-s,1,"\n")%r(afp,1,"\n")%r(giop,1,"\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port1029-TCP:V=7.98%I=7%D=3/18%Time=69BA7FF5%P=x86_64-pc-linux-gnu%r(NU
+SF:LL,1,"\n")%r(DNSVersionBindReqTCP,1,"\n")%r(GenericLines,1,"\n")%r(GetR
+SF:equest,1,"\n")%r(HTTPOptions,1,"\n")%r(RTSPRequest,1,"\n")%r(RPCCheck,1
+SF:,"\n")%r(DNSStatusRequestTCP,1,"\n")%r(Help,1,"\n")%r(SSLSessionReq,1,"
+SF:\n")%r(TerminalServerCookie,1,"\n")%r(TLSSessionReq,1,"\n")%r(Kerberos,
+SF:1,"\n")%r(SMBProgNeg,1,"\n")%r(X11Probe,1,"\n")%r(FourOhFourRequest,1,"
+SF:\n")%r(LPDString,1,"\n")%r(LDAPSearchReq,1,"\n")%r(LDAPBindReq,1,"\n")%
+SF:r(SIPOptions,1,"\n")%r(LANDesk-RC,1,"\n")%r(TerminalServer,1,"\n")%r(NC
+SF:P,1,"\n")%r(NotesRPC,1,"\n")%r(JavaRMI,1,"\n")%r(WMSRequest,1,"\n")%r(o
+SF:racle-tns,1,"\n")%r(ms-sql-s,1,"\n")%r(afp,1,"\n")%r(giop,1,"\n");
+Service Info: Hosts: server.a74568a74ecf.com, local; OSs: Linux, Windows; Device: PBX; CPE: cpe:/o:linux:linux_kernel, cpe:/o:microsoft:windows
+
+Host script results:
+| smb-os-discovery: 
+|   OS: Windows 7 Professional 7600 (Windows 7 Professional 6.1)
+|   OS CPE: cpe:/o:microsoft:windows_7::-:professional
+|   NetBIOS computer name: ADFS\x00
+|   Workgroup: DACH\x00
+|_  System time: 2026-03-18T05:01:30+01:00
+| smb-security-mode: 
+|   account_used: guest
+|   authentication_level: user
+|   challenge_response: supported
+|_  message_signing: disabled (dangerous, but default)
+|_smb2-time: Protocol negotiation failed (SMB2)
+|_smb2-security-mode: Couldn't establish a SMBv2 connection.
+|_clock-skew: mean: -7h26m23s, deviation: 42m22s, median: -7h56m21s
+| p2p-conficker: 
+|   Checking for Conficker.C or higher...
+|   Check 1 (port 17459/tcp): CLEAN (Data too short)
+|   Check 2 (port 18882/tcp): CLEAN (Data too short)
+|   Check 3 (port 64409/udp): CLEAN (Failed to receive data)
+|   Check 4 (port 37448/udp): CLEAN (Timeout)
+|_  0/4 checks are positive: Host is CLEAN or ports are blocked
+
+Read data files from: /usr/bin/../share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Mar 18 13:19:18 2026 -- 1 IP address (1 host up) scanned in 2627.76 seconds

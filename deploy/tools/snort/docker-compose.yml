@@ -1,0 +1,58 @@
+services:
+  snort3:
+    image: issgupat/snort-docker-sand5g:latest
+    hostname: snort3
+    extra_hosts:
+      - "snort3:127.0.0.1"
+    network_mode: "host"
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - custom_data:/home/snorty/custom
+      - alerts_data:/home/snorty/alerts
+      - /etc/localtime:/etc/localtime:ro
+    environment:
+      - TZ=Europe/Athens
+      - IDS_MODE=${IDS_MODE:-n2}
+      - IDS_QUEUE=${IDS_QUEUE:-0}
+      - IDS_CONF_FILE=${IDS_CONF_FILE:-/home/snorty/custom/custom_snort.lua}
+      - IDS_VERBOSE=${IDS_VERBOSE:-1}
+      - IDS_DAQ_MODE=${IDS_DAQ_MODE:-nfq}
+      - IDS_ALERT_MODE=${IDS_ALERT_MODE:-alert_json}
+      - N2_IF=${N2_IF:-lo}
+      - N2_PORT=${N2_PORT:-38412}
+      - N3_IF=${N3_IF:-ens3}
+    privileged: true
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+
+  fileagent:
+    image: issgupat/fileagent-docker-sand5g:latest
+    environment:
+      - PORT=8000
+      - HOST=0.0.0.0
+      - FILE=${IDS_MODE:-n2}.rules
+      - DIRECTORY=/app/custom
+    hostname: fileagent
+    network_mode: "host"
+    ports:
+      - "8000:8000"
+    volumes:
+      - custom_data:/app/custom
+
+volumes:
+  alerts_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ./volumes/alerts
+
+  custom_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ./volumes/custom

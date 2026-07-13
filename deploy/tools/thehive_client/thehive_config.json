@@ -1,0 +1,19 @@
+{
+  "base_url": "http://thehive:9000",
+  "api_token": "",
+  "timeout": 30,
+  "verify_tls": false,
+
+  "_defaults": {
+    "severity": "medium",
+    "tlp": "amber",
+    "pap": "amber",
+    "tags": ["sand5g", "spa-suite", "sbom", "automated"]
+  },
+
+  "_notes": {
+    "base_url_local": "http://localhost:9000",
+    "base_url_lab":   "http://10.1.6.162:9000",
+    "base_url_compose": "http://thehive:9000"
+  }
+}

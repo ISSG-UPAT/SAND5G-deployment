@@ -1,0 +1,23 @@
+ARG BASE_IMAGE=prometheus-reader:latest
+FROM ${BASE_IMAGE}
+
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+ENV CONFIG_FILE=conf.yaml
+ENV OUTPUT_FILE=metrics_output.json
+
+
+WORKDIR /home/promy
+
+
+COPY app/ /home/promy/app/
+COPY volumes/scripts /home/promy/scripts
+
+RUN pip install --no-cache-dir -U pip \
+    && pip install --no-cache-dir -r /home/promy/app/requirements.txt \
+    && chmod +x /home/promy/scripts/entrypoint.sh 
+
+USER 10001:10001
+
+CMD ["tail", "-f", "/dev/null"]
+# ENTRYPOINT ["/home/promy/scripts/entrypoint.sh"]

@@ -1,0 +1,29 @@
+# Local secrets and operator-only files
+.env
+.env.*
+!.env.example
+vault_pass
+passwords
+
+# Python build, cache, and virtualenv outputs
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.venvs/
+app_venv/
+
+# Generated analysis and runtime artifacts
+cache/
+eve.json
+# deploy/artifacts/experiments/
+deploy/tools/*/volumes/
+deploy/tools/netbird/volumes/data/
+
+# Local documentation scratch output
+snort_documentation/
+
+

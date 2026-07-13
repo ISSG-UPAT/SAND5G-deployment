@@ -1,0 +1,18 @@
+# Builds microsocks — a minimal SOCKS5 proxy.
+# Runs as a sidecar in the NetBird container's network namespace so all proxy
+# traffic is routed through the WireGuard tunnel automatically.
+#
+# Usage: make build-socks5
+# The portal sets HTTPS_PROXY=socks5://sand5g-netbird:1080 to route SPA traffic
+# through this proxy without affecting local Docker service calls (which use HTTP).
+
+FROM alpine:3.19 AS builder
+RUN apk add --no-cache git build-base
+RUN git clone --depth 1 https://github.com/rofl0r/microsocks.git /src
+WORKDIR /src
+RUN make
+
+FROM alpine:3.19
+COPY --from=builder /src/microsocks /usr/local/bin/microsocks
+EXPOSE 1080
+ENTRYPOINT ["microsocks", "-p", "1080"]

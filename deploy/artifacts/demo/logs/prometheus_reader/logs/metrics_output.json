@@ -1,0 +1,166 @@
+{
+  "history": [
+    {
+      "collected_at": "2026-04-16T11:22:09Z",
+      "count": 3,
+      "metrics": [
+        {
+          "prometheus": "open5GS_k8s",
+          "query_family": "amf_related_metrics",
+          "metric_name": "amf_active_sessions",
+          "query": "amf_active_sessions",
+          "value": null,
+          "timestamp": null,
+          "labels": {},
+          "error": null
+        },
+        {
+          "prometheus": "open5GS_k8s",
+          "query_family": "amf_related_metrics",
+          "metric_name": "gnb",
+          "query": "gnb",
+          "value": "1",
+          "timestamp": 1776338529.727,
+          "labels": {
+            "__name__": "gnb",
+            "container": "sand5g-open5gs-amf",
+            "endpoint": "metrics",
+            "instance": "192.168.219.76:9090",
+            "job": "sand5g-open5gs-amf-metrics",
+            "namespace": "open5gs",
+            "pod": "sand5g-open5gs-amf-68cbb69f5f-r7rvw",
+            "service": "sand5g-open5gs-amf-metrics"
+          },
+          "error": null
+        },
+        {
+          "prometheus": "open5GS_k8s",
+          "query_family": "amf_related_metrics",
+          "metric_name": "ran_ue",
+          "query": "ran_ue",
+          "value": "4",
+          "timestamp": 1776338529.735,
+          "labels": {
+            "__name__": "ran_ue",
+            "container": "sand5g-open5gs-amf",
+            "endpoint": "metrics",
+            "instance": "192.168.219.76:9090",
+            "job": "sand5g-open5gs-amf-metrics",
+            "namespace": "open5gs",
+            "pod": "sand5g-open5gs-amf-68cbb69f5f-r7rvw",
+            "service": "sand5g-open5gs-amf-metrics"
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-04-16T11:22:19Z",
+      "count": 3,
+      "metrics": [
+        {
+          "prometheus": "open5GS_k8s",
+          "query_family": "amf_related_metrics",
+          "metric_name": "amf_active_sessions",
+          "query": "amf_active_sessions",
+          "value": null,
+          "timestamp": null,
+          "labels": {},
+          "error": null
+        },
+        {
+          "prometheus": "open5GS_k8s",
+          "query_family": "amf_related_metrics",
+          "metric_name": "gnb",
+          "query": "gnb",
+          "value": "1",
+          "timestamp": 1776338539.779,
+          "labels": {
+            "__name__": "gnb",
+            "container": "sand5g-open5gs-amf",
+            "endpoint": "metrics",
+            "instance": "192.168.219.76:9090",
+            "job": "sand5g-open5gs-amf-metrics",
+            "namespace": "open5gs",
+            "pod": "sand5g-open5gs-amf-68cbb69f5f-r7rvw",
+            "service": "sand5g-open5gs-amf-metrics"
+          },
+          "error": null
+        },
+        {
+          "prometheus": "open5GS_k8s",
+          "query_family": "amf_related_metrics",
+          "metric_name": "ran_ue",
+          "query": "ran_ue",
+          "value": "4",
+          "timestamp": 1776338539.791,
+          "labels": {
+            "__name__": "ran_ue",
+            "container": "sand5g-open5gs-amf",
+            "endpoint": "metrics",
+            "instance": "192.168.219.76:9090",
+            "job": "sand5g-open5gs-amf-metrics",
+            "namespace": "open5gs",
+            "pod": "sand5g-open5gs-amf-68cbb69f5f-r7rvw",
+            "service": "sand5g-open5gs-amf-metrics"
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-04-16T11:22:29Z",
+      "count": 3,
+      "metrics": [
+        {
+          "prometheus": "open5GS_k8s",
+          "query_family": "amf_related_metrics",
+          "metric_name": "amf_active_sessions",
+          "query": "amf_active_sessions",
+          "value": null,
+          "timestamp": null,
+          "labels": {},
+          "error": null
+        },
+        {
+          "prometheus": "open5GS_k8s",
+          "query_family": "amf_related_metrics",
+          "metric_name": "gnb",
+          "query": "gnb",
+          "value": "1",
+          "timestamp": 1776338549.847,
+          "labels": {
+            "__name__": "gnb",
+            "container": "sand5g-open5gs-amf",
+            "endpoint": "metrics",
+            "instance": "192.168.219.76:9090",
+            "job": "sand5g-open5gs-amf-metrics",
+            "namespace": "open5gs",
+            "pod": "sand5g-open5gs-amf-68cbb69f5f-r7rvw",
+            "service": "sand5g-open5gs-amf-metrics"
+          },
+          "error": null
+        },
+        {
+          "prometheus": "open5GS_k8s",
+          "query_family": "amf_related_metrics",
+          "metric_name": "ran_ue",
+          "query": "ran_ue",
+          "value": "4",
+          "timestamp": 1776338549.855,
+          "labels": {
+            "__name__": "ran_ue",
+            "container": "sand5g-open5gs-amf",
+            "endpoint": "metrics",
+            "instance": "192.168.219.76:9090",
+            "job": "sand5g-open5gs-amf-metrics",
+            "namespace": "open5gs",
+            "pod": "sand5g-open5gs-amf-68cbb69f5f-r7rvw",
+            "service": "sand5g-open5gs-amf-metrics"
+          },
+          "error": null
+        }
+      ]
+    }
+  ]
+}

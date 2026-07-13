@@ -1,0 +1,204 @@
+services:
+  snort3:
+    image: issgupat/snort-docker-sand5g:latest
+    hostname: snort3
+    network_mode: "host"
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - snort_custom_data:/home/snorty/custom
+      - snort_alerts_data:/home/snorty/alerts
+      - /etc/localtime:/etc/localtime:ro
+      # - pcap_data:/home/snorty/pcap
+    environment:
+      - TZ=Europe/Athens
+      - IDS_MODE=n6
+      - IDS_QUEUE=0
+      - N6_IF=ogstun
+      - IDS_RULES_FILE=/home/snorty/custom/local.rules
+
+    privileged: true
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+
+  suricata:
+    image: issgupat/suricata-package:latest
+    # hostname: suricata
+    network_mode: "host"
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - suricata_custom_data:/home/suricaty/custom
+      - suricata_alerts_data:/home/suricaty/alerts
+      - /etc/localtime:/etc/localtime:ro
+      - pcap_data:/home/suricaty/pcap
+    environment:
+      - TZ=Europe/Athens
+      - IDS_MODE=n3
+      - IDS_QUEUE=1
+      - N3_IF=ens3
+      - TUN_IF=ogstun
+    privileged: true
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+
+  fileagent:
+    image: issgupat/fileagent-docker-sand5g:latest
+    environment:
+      - PORT=8000
+      - HOST="0.0.0.0"
+      - FILE=paper.rules
+      - DIRECTORY=/app/custom
+    hostname: fileagent
+    networks:
+      - sand5g_proxy
+    volumes:
+      - snort_custom_data:/app/custom
+    restart: unless-stopped
+
+  sbompy:
+    image: issgupat/sbompy:latest
+    hostname: sbompy
+    environment:
+      - SBOMPY_WORKERS=2
+      - SBOMPY_PORT=8080
+      - SBOMPY_TOOL_DEFAULT=syft
+      - SBOMPY_FORMAT_DEFAULT=syft-json
+      # Uncomment to protect the API with a key
+      # - SBOMPY_API_KEY=${SBOMPY_API_KEY:-}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - sbompy_data:/data
+    restart: unless-stopped
+    group_add:
+      # DOCKER_SOCKET_GID=$(stat -c '%g' /var/run/docker.sock)
+      - "${DOCKER_SOCKET_GID:-999}"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - sand5g_proxy
+
+  netbird:
+    image: netbirdio/netbird:latest
+    container_name: sand5g-netbird
+    hostname: ${NB_HOSTNAME:-sand5g-peer}
+    cap_add:
+      - NET_ADMIN
+      - SYS_ADMIN
+      - SYS_RESOURCE
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    env_file:
+      # - path: .env
+      #   required: false
+      - path: ../../tools/netbird/.env
+        required: false
+    volumes:
+      - netbird_data:/var/lib/netbird
+    restart: unless-stopped
+    networks:
+      sand5g_proxy:
+
+
+  socks5:
+    build:
+      context: ../../tools/netbird
+      dockerfile: Dockerfile.socks5
+    image: sand5g-socks5:latest
+    container_name: sand5g-socks5
+    network_mode: "container:sand5g-netbird"
+    restart: unless-stopped
+    depends_on:
+      - netbird
+
+  sand5g-portal:
+    image: ${REGISTRY:-issgupat}/sand5g-portal:${TAG:-latest}
+    build:
+      context: ../../tools/sand5g-portal
+      dockerfile: src/Dockerfile
+    hostname: sand5g-portal
+    ports:
+      - "8083:8083"
+    volumes:
+      - sand5g_portal_data:/data
+      - sbompy_data:/data/sbompy:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ${PORTAL_SSH_KEY_PATH:-/dev/null}:/run/secrets/portal_ssh_key:ro
+    env_file:
+      # - path: .env
+      #   required: false
+      - path: ../../tools/sand5g-portal/.env
+        required: false
+    environment:
+      - PORTAL_PORT=8083
+      - PORTAL_ENV=compose
+      - HTTPS_PROXY=socks5://sand5g-netbird:1080
+    restart: unless-stopped
+    depends_on:
+      - netbird
+      - socks5
+      - sbompy
+    networks:
+      - sand5g_proxy
+
+
+
+volumes:
+  snort_alerts_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ../../tools/snort/volumes/alerts
+
+  snort_custom_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ../../tools/snort/volumes/custom
+
+  suricata_alerts_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ../../tools/suricata/volumes/alerts
+
+  suricata_custom_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ../../tools/suricata/volumes/custom
+
+
+  sbompy_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ../../tools/sbompy/sbompy_data
+
+  sand5g_portal_data:
+
+  netbird_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ../../tools/netbird/volumes/data
+
+networks:
+  sand5g_proxy:
+    external: true
+    name: sand5g_proxy

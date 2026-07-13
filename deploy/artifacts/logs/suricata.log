@@ -1,0 +1,308 @@
+[96 - Suricata-Main] 2026-01-07 12:47:26 Notice: suricata: This is Suricata version 8.0.2 RELEASE running in USER mode
+[96 - Suricata-Main] 2026-01-07 12:47:26 Info: cpu: CPUs/cores online: 4
+[96 - Suricata-Main] 2026-01-07 12:47:26 Info: suricata: Setting engine mode to IDS mode by default
+[96 - Suricata-Main] 2026-01-07 12:47:26 Info: exception-policy: master exception-policy set to: auto
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: suricata: Preparing unexpected signal handling
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: logopenfile: fast output device (regular) initialized: fast.log
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: logopenfile: stats output device (regular) initialized: stats.log
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/00
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/01
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/02
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/03
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/04
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/05
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/06
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/07
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/08
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/09
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/0a
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/0b
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/0c
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/0d
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/0e
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/0f
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/10
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/11
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/12
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/13
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/14
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/15
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/16
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/17
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/18
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/19
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/1a
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/1b
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/1c
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/1d
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/1e
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/1f
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/20
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/21
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/22
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/23
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/24
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/25
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/26
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/27
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/28
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/29
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/2a
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/2b
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/2c
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/2d
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/2e
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/2f
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/30
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/31
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/32
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/33
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/34
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/35
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/36
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/37
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/38
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/39
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/3a
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/3b
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/3c
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/3d
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/3e
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/3f
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/40
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/41
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/42
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/43
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/44
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/45
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/46
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/47
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/48
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/49
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/4a
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/4b
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/4c
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/4d
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/4e
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/4f
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/50
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/51
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/52
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/53
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/54
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/55
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/56
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/57
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/58
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/59
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/5a
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/5b
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/5c
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/5d
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/5e
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/5f
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/60
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/61
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/62
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/63
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/64
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/65
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/66
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/67
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/68
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/69
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/6a
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/6b
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/6c
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/6d
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/6e
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/6f
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/70
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/71
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/72
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/73
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/74
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/75
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/76
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/77
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/78
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/79
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/7a
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/7b
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/7c
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/7d
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/7e
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/7f
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/80
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/81
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/82
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/83
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/84
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/85
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/86
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/87
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/88
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/89
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/8a
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/8b
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/8c
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/8d
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/8e
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/8f
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/90
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/91
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/92
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/93
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/94
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/95
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/96
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/97
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/98
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/99
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/9a
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/9b
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/9c
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/9d
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/9e
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/9f
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/a0
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/a1
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/a2
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/a3
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/a4
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/a5
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/a6
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/a7
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/a8
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/a9
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/aa
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/ab
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/ac
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/ad
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/ae
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/af
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/b0
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/b1
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/b2
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/b3
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/b4
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/b5
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/b6
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/b7
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/b8
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/b9
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/ba
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/bb
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/bc
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/bd
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/be
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/bf
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/c0
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/c1
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/c2
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/c3
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/c4
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/c5
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/c6
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/c7
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/c8
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/c9
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/ca
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/cb
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/cc
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/cd
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/ce
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/cf
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/d0
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/d1
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/d2
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/d3
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/d4
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/d5
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/d6
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/d7
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/d8
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/d9
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/da
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/db
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/dc
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/dd
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/de
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/df
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/e0
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/e1
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/e2
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/e3
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/e4
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/e5
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/e6
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/e7
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/e8
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/e9
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/ea
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/eb
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/ec
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/ed
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/ee
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/ef
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/f0
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/f1
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/f2
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/f3
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/f4
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/f5
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/f6
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/f7
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/f8
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/f9
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/fa
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/fb
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/fc
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/fd
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/fe
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/ff
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: output-filestore: Filestore (v2) creating directory logs/filestore/tmp
+[96 - Suricata-Main] 2026-01-07 12:47:27 Warning: detect-classtype: signature sid:9500007 uses unknown classtype: "exfiltration", using default priority 3. This message won't be shown again for this classtype
+[96 - Suricata-Main] 2026-01-07 12:47:27 Error: detect-parse: bad option value formatting (possible missing semicolon) for keyword msg: '"SAND5G A18 HTTP command injection delimiters ('
+[96 - Suricata-Main] 2026-01-07 12:47:27 Error: detect: error parsing signature "alert http any any -> $HOME_NET any (msg:"SAND5G A18 HTTP command injection delimiters (;|`)"; http.uri; pcre:"/(;|\||%7C|`|%60)/U"; classtype:web-application-attack; metadata: mitre_tactic "Execution", mitre_technique_id "T1059"; sid:9500018; rev:1;)" from file ../custom/5g.rules at line 35
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: detect: 1 rule files processed. 19 rules successfully loaded, 1 rules failed, 0 rules skipped
+[96 - Suricata-Main] 2026-01-07 12:47:27 Warning: threshold-config: Error opening file: "/etc/suricata/suricata//threshold.config": No such file or directory
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: detect: 19 signatures processed. 1 are IP-only rules, 4 are inspecting packet payload, 8 inspect application layer, 0 are decoder event only
+[96 - Suricata-Main] 2026-01-07 12:47:27 Warning: detect: rule 9500012: SYN-only to port(s) 445:445 w/o direction specified, disabling for toclient direction
+[96 - Suricata-Main] 2026-01-07 12:47:27 Warning: detect: rule 9500013: SYN-only to port(s) 22:22 w/o direction specified, disabling for toclient direction
+[96 - Suricata-Main] 2026-01-07 12:47:27 Warning: detect: rule 9500014: SYN-only to port(s) 3389:3389 w/o direction specified, disabling for toclient direction
+[97 - RX#01] 2026-01-07 12:47:27 Info: pcap: Starting file run for uncategorized_2.pcap
+[96 - Suricata-Main] 2026-01-07 12:47:27 Notice: threads: Threads created -> RX: 1 W: 4 FM: 1 FR: 1   Engine started.
+[97 - RX#01] 2026-01-07 12:47:27 Info: checksum: Less than 1/10th of packets have an invalid checksum, assuming checksum offloading is NOT used (71/1000)
+[97 - RX#01] 2026-01-07 12:47:27 Info: pcap: pcap file uncategorized_2.pcap end of file reached (pcap err code 0)
+[96 - Suricata-Main] 2026-01-07 12:47:27 Notice: suricata: Signal Received.  Stopping engine.
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: suricata: time elapsed 0.179s
+[97 - RX#01] 2026-01-07 12:47:27 Notice: pcap: read 1 file, 34694 packets, 7664583 bytes
+[96 - Suricata-Main] 2026-01-07 12:47:27 Info: counters: Alerts: 37
+[109 - Suricata-Main] 2026-01-07 12:47:59 Notice: suricata: This is Suricata version 8.0.2 RELEASE running in USER mode
+[109 - Suricata-Main] 2026-01-07 12:47:59 Info: cpu: CPUs/cores online: 4
+[109 - Suricata-Main] 2026-01-07 12:47:59 Info: suricata: Setting engine mode to IDS mode by default
+[109 - Suricata-Main] 2026-01-07 12:47:59 Info: exception-policy: master exception-policy set to: auto
+[109 - Suricata-Main] 2026-01-07 12:47:59 Info: suricata: Preparing unexpected signal handling
+[109 - Suricata-Main] 2026-01-07 12:47:59 Info: logopenfile: fast output device (regular) initialized: fast.log
+[109 - Suricata-Main] 2026-01-07 12:47:59 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[109 - Suricata-Main] 2026-01-07 12:47:59 Info: logopenfile: stats output device (regular) initialized: stats.log
+[109 - Suricata-Main] 2026-01-07 12:47:59 Warning: detect-classtype: signature sid:9500007 uses unknown classtype: "exfiltration", using default priority 3. This message won't be shown again for this classtype
+[109 - Suricata-Main] 2026-01-07 12:47:59 Error: detect-parse: bad option value formatting (possible missing semicolon) for keyword msg: '"SAND5G A18 HTTP command injection delimiters ('
+[109 - Suricata-Main] 2026-01-07 12:47:59 Error: detect: error parsing signature "alert http any any -> $HOME_NET any (msg:"SAND5G A18 HTTP command injection delimiters (;|`)"; http.uri; pcre:"/(;|\||%7C|`|%60)/U"; classtype:web-application-attack; metadata: mitre_tactic "Execution", mitre_technique_id "T1059"; sid:9500018; rev:1;)" from file ../custom/5g.rules at line 35
+[109 - Suricata-Main] 2026-01-07 12:47:59 Info: detect: 1 rule files processed. 19 rules successfully loaded, 1 rules failed, 0 rules skipped
+[109 - Suricata-Main] 2026-01-07 12:47:59 Warning: threshold-config: Error opening file: "/etc/suricata/suricata//threshold.config": No such file or directory
+[109 - Suricata-Main] 2026-01-07 12:47:59 Info: detect: 19 signatures processed. 1 are IP-only rules, 4 are inspecting packet payload, 8 inspect application layer, 0 are decoder event only
+[109 - Suricata-Main] 2026-01-07 12:47:59 Warning: detect: rule 9500012: SYN-only to port(s) 445:445 w/o direction specified, disabling for toclient direction
+[109 - Suricata-Main] 2026-01-07 12:47:59 Warning: detect: rule 9500013: SYN-only to port(s) 22:22 w/o direction specified, disabling for toclient direction
+[109 - Suricata-Main] 2026-01-07 12:47:59 Warning: detect: rule 9500014: SYN-only to port(s) 3389:3389 w/o direction specified, disabling for toclient direction
+[110 - RX#01] 2026-01-07 12:47:59 Info: pcap: Starting file run for uncategorized.pcap
+[109 - Suricata-Main] 2026-01-07 12:47:59 Notice: threads: Threads created -> RX: 1 W: 4 FM: 1 FR: 1   Engine started.
+[110 - RX#01] 2026-01-07 12:47:59 Info: checksum: Less than 1/10th of packets have an invalid checksum, assuming checksum offloading is NOT used (42/1000)
+[110 - RX#01] 2026-01-07 12:47:59 Info: pcap: pcap file uncategorized.pcap end of file reached (pcap err code 0)
+[109 - Suricata-Main] 2026-01-07 12:47:59 Notice: suricata: Signal Received.  Stopping engine.
+[109 - Suricata-Main] 2026-01-07 12:47:59 Info: suricata: time elapsed 0.170s
+[110 - RX#01] 2026-01-07 12:47:59 Notice: pcap: read 1 file, 31355 packets, 7472732 bytes
+[109 - Suricata-Main] 2026-01-07 12:47:59 Info: counters: Alerts: 20

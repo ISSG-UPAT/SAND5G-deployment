@@ -1,0 +1,21 @@
+services:
+  thehive:
+    image: thehiveproject/thehive4:4.1.24
+    ports:
+      - "0.0.0.0:9000:9000"
+    environment:
+      - MAX_HEAP_SIZE=1G
+      - HEAP_NEWSIZE=1G
+    volumes:
+      - ./vol/thehive/application.conf:/etc/thehive/application.conf
+      - ./vol/thehive/db:/opt/thp/thehive/db
+      - ./vol/thehive/index:/opt/thp/thehive/index
+      - ./vol/thehive/data:/opt/thp/thehive/data
+    command: --no-config --no-config-secret
+    networks:
+      - sand5g_proxy
+
+networks:
+  sand5g_proxy:
+    external: true
+    name: sand5g_proxy

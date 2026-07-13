@@ -1,0 +1,30 @@
+services:
+  sand5g-portal:
+    image: ${REGISTRY:-issgupat}/sand5g-portal:${TAG:-latest}
+    build:
+      context: .
+      dockerfile: src/Dockerfile
+    container_name: sand5g-portal
+    ports:
+      - "8083:8083"
+    volumes:
+      - sand5g_portal_data:/data
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ${PORTAL_SSH_KEY_PATH:-/dev/null}:/run/secrets/portal_ssh_key:ro
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - PORTAL_PORT=8083
+      - PORTAL_ENV=compose
+      - HTTPS_PROXY=socks5://sand5g-netbird-standalone:1080
+    restart: unless-stopped
+    networks:
+      - sand5g_proxy
+
+networks:
+  sand5g_proxy:
+    external: true
+
+volumes:
+  sand5g_portal_data:

@@ -1,0 +1,32 @@
+services:
+  prometheus-reader:
+    image: issgupat/prometheus-reader:latest
+    build:
+      context: ./src
+      dockerfile: Dockerfile
+    container_name: prometheus-reader
+    user: "${APP_UID:-0}:${APP_GID:-0}"
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+      CONFIG_FILE: conf.yaml
+      OUTPUT_FILE: metrics_output.json
+    volumes:
+      - alerts_data:/home/promy/alerts
+      - custom_data:/home/promy/custom
+    restart: unless-stopped
+
+volumes:
+  alerts_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ./volumes/alerts
+
+  custom_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ./volumes/custom

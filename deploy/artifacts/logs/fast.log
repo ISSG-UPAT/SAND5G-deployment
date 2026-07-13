@@ -1,0 +1,57 @@
+01/07/2026-10:07:02.912653  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:53283 -> 10.1.6.162:103
+01/07/2026-10:07:02.752091  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:56907 -> 10.1.6.162:584
+01/07/2026-10:07:00.432916  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:61466 -> 10.1.6.162:775
+01/07/2026-10:07:35.920816  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:61028 -> 10.1.6.162:839
+01/07/2026-10:07:41.221357  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:45865 -> 10.1.6.162:171
+01/07/2026-10:07:52.479487  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:58467 -> 10.1.6.162:767
+01/07/2026-10:08:05.436254  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:43701 -> 10.1.6.162:588
+01/07/2026-10:08:22.055979  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:41714 -> 10.1.6.162:276
+01/07/2026-10:08:30.603576  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:64356 -> 10.1.6.162:16
+01/07/2026-10:08:42.005920  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:61868 -> 10.1.6.162:249
+01/07/2026-10:08:51.158463  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:56215 -> 10.1.6.162:53
+01/07/2026-10:08:53.537237  [**] [1:9500008:1] SAND5G A08 ICMP tunneling: oversized echo payload [**] [Classification: Unknown Classtype] [Priority: 3] {ICMP} 10.1.6.154:8 -> 10.1.6.162:0
+01/07/2026-10:08:55.874084  [**] [1:9500010:1] SAND5G A10 SSDP M-SEARCH discovery flood [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:63722 -> 10.1.6.162:1900
+01/07/2026-10:09:04.988324  [**] [1:9500012:1] SAND5G A12 SMB scan/brute-rate to 445 [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 10.1.6.154:40000 -> 10.1.6.162:445
+01/07/2026-10:08:52.249860  [**] [1:9500007:1] SAND5G A07 DNS tunneling/exfil: long subdomain queries [**] [Classification: (null)] [Priority: 3] {UDP} 10.1.6.154:43998 -> 10.1.6.162:53
+01/07/2026-10:08:54.757506  [**] [1:9500009:1] SAND5G A09 NTP amplification probe (monlist) [**] [Classification: Attempted Denial of Service] [Priority: 2] {UDP} 10.1.6.154:49429 -> 10.1.6.162:123
+01/07/2026-10:08:56.984171  [**] [1:9500011:1] SAND5G A11 Memcached UDP amplification probe (stats) [**] [Classification: Attempted Denial of Service] [Priority: 2] {UDP} 10.1.6.154:40626 -> 10.1.6.162:11211
+01/07/2026-10:10:06.276213  [**] [1:9500013:1] SAND5G A13 SSH brute-rate to 22 [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 10.1.6.154:40000 -> 10.1.6.162:22
+01/07/2026-10:11:07.487875  [**] [1:9500014:1] SAND5G A14 RDP brute-rate to 3389 [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 10.1.6.154:40000 -> 10.1.6.162:3389
+01/07/2026-10:13:45.536468  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:62978 -> 10.1.6.162:429
+01/07/2026-10:13:56.436547  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:45960 -> 10.1.6.162:354
+01/07/2026-10:14:06.100393  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:53578 -> 10.1.6.162:586
+01/07/2026-10:14:15.889145  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:51609 -> 10.1.6.162:593
+01/07/2026-10:14:26.441395  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:47537 -> 10.1.6.162:358
+01/07/2026-10:14:36.674560  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:49445 -> 10.1.6.162:880
+01/07/2026-10:14:43.997758  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:54629 -> 10.1.6.162:532
+01/07/2026-10:14:53.501256  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:46824 -> 10.1.6.162:934
+01/07/2026-10:15:03.874148  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:44793 -> 10.1.6.162:365
+01/07/2026-10:15:14.117860  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:42900 -> 10.1.6.162:194
+01/07/2026-10:15:23.988757  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:47443 -> 10.1.6.162:871
+01/07/2026-10:15:35.178888  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:46843 -> 10.1.6.162:53
+01/07/2026-10:15:37.372801  [**] [1:9500008:1] SAND5G A08 ICMP tunneling: oversized echo payload [**] [Classification: Unknown Classtype] [Priority: 3] {ICMP} 10.1.6.154:8 -> 10.1.6.162:0
+01/07/2026-10:15:36.191197  [**] [1:9500007:1] SAND5G A07 DNS tunneling/exfil: long subdomain queries [**] [Classification: (null)] [Priority: 3] {UDP} 10.1.6.154:47567 -> 10.1.6.162:53
+01/07/2026-10:15:38.471194  [**] [1:9500009:1] SAND5G A09 NTP amplification probe (monlist) [**] [Classification: Attempted Denial of Service] [Priority: 2] {UDP} 10.1.6.154:52489 -> 10.1.6.162:123
+01/07/2026-10:15:39.634014  [**] [1:9500010:1] SAND5G A10 SSDP M-SEARCH discovery flood [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:41694 -> 10.1.6.162:1900
+01/07/2026-10:15:40.715671  [**] [1:9500011:1] SAND5G A11 Memcached UDP amplification probe (stats) [**] [Classification: Attempted Denial of Service] [Priority: 2] {UDP} 10.1.6.154:49936 -> 10.1.6.162:11211
+01/07/2026-10:15:48.799000  [**] [1:9500012:1] SAND5G A12 SMB scan/brute-rate to 445 [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 10.1.6.154:40000 -> 10.1.6.162:445
+01/07/2026-09:53:59.617148  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:48280 -> 10.1.6.162:222
+01/07/2026-09:54:08.798128  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:56582 -> 10.1.6.162:26
+01/07/2026-09:54:17.694771  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:64926 -> 10.1.6.162:180
+01/07/2026-09:54:27.743228  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:42501 -> 10.1.6.162:83
+01/07/2026-09:54:37.889796  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:62120 -> 10.1.6.162:120
+01/07/2026-09:54:48.022157  [**] [1:9500005:1] SAND5G A05 TCP SYN port scan against core/NFs [**] [Classification: Detection of a Network Scan] [Priority: 3] {TCP} 10.1.6.154:62116 -> 10.1.6.162:883
+01/07/2026-09:54:54.897969  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:61483 -> 10.1.6.162:207
+01/07/2026-09:55:04.773891  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:48468 -> 10.1.6.162:856
+01/07/2026-09:55:14.906514  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:42017 -> 10.1.6.162:953
+01/07/2026-09:55:24.993741  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:46227 -> 10.1.6.162:904
+01/07/2026-09:55:35.129733  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:60838 -> 10.1.6.162:1013
+01/07/2026-09:55:44.949681  [**] [1:9500006:1] SAND5G A06 UDP port scan against common services [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:50936 -> 10.1.6.162:482
+01/07/2026-09:55:48.472435  [**] [1:9500007:1] SAND5G A07 DNS tunneling/exfil: long subdomain queries [**] [Classification: (null)] [Priority: 3] {UDP} 10.1.6.154:46465 -> 10.1.6.162:53
+01/07/2026-09:55:50.869409  [**] [1:9500009:1] SAND5G A09 NTP amplification probe (monlist) [**] [Classification: Attempted Denial of Service] [Priority: 2] {UDP} 10.1.6.154:62000 -> 10.1.6.162:123
+01/07/2026-09:55:49.679030  [**] [1:9500008:1] SAND5G A08 ICMP tunneling: oversized echo payload [**] [Classification: Unknown Classtype] [Priority: 3] {ICMP} 10.1.6.154:8 -> 10.1.6.162:0
+01/07/2026-09:55:52.163573  [**] [1:9500010:1] SAND5G A10 SSDP M-SEARCH discovery flood [**] [Classification: Detection of a Network Scan] [Priority: 3] {UDP} 10.1.6.154:48230 -> 10.1.6.162:1900
+01/07/2026-09:55:53.401277  [**] [1:9500011:1] SAND5G A11 Memcached UDP amplification probe (stats) [**] [Classification: Attempted Denial of Service] [Priority: 2] {UDP} 10.1.6.154:56660 -> 10.1.6.162:11211
+01/07/2026-09:56:01.781762  [**] [1:9500012:1] SAND5G A12 SMB scan/brute-rate to 445 [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 10.1.6.154:40000 -> 10.1.6.162:445
+01/07/2026-09:57:02.789649  [**] [1:9500013:1] SAND5G A13 SSH brute-rate to 22 [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 10.1.6.154:40000 -> 10.1.6.162:22
+01/07/2026-09:58:03.981902  [**] [1:9500014:1] SAND5G A14 RDP brute-rate to 3389 [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 10.1.6.154:40000 -> 10.1.6.162:3389
