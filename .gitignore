@@ -27,3 +27,4 @@ deploy/tools/netbird/volumes/data/
 snort_documentation/
 
 
+.project-state.json
